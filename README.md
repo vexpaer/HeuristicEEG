@@ -10,7 +10,7 @@ HL 是用实验反馈改写和选择程序的学习范式。本次 EEG-HL 从 70
 
 ![PhysioNet-MI 四分类实测与论文参考](physionet_mi/figures/physionet_mi.png)
 
-**[六轮续研与逐人对比](physionet_mi/rounds/README.md)**　同一验证集上，平衡准确率从 57.09% 提高到 60.62%（+3.52 个百分点），19 人中有 15 人提高。新版没有重跑已使用的测试集，上方测试成绩属于原程序。
+**[六轮续研与逐人对比](physionet_mi/rounds/README.md)**　同一验证集上，平衡准确率从 57.09% 提高到 60.62%（+3.52 个百分点），19 人中有 15 人提高。上方测试成绩属于原程序。后续[回顾性测试分析](results/visualization/README.md)复用了测试集，覆盖 51 个清单条目、50 个独立程序，未据此重新选型。
 
 ## Shin2017A 左右手运动想象实验
 

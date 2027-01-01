@@ -1,0 +1,10 @@
+{
+  "winner": "r7_pulses_24",
+  "partition": "validation",
+  "trials": 1734,
+  "sha256": {
+    "physionet_mi/rounds/results/seal.json": "129739fb746c5912cf6c781e322ebbfded85c12229d530d27ada0a5578dd3f8d",
+    "physionet_mi/rounds/results/ranking.csv": "b82f204242d0c1ed3dd00c3826112ea9b52c9c76f4f23fd6e77525d1550fffb8",
+    "physionet_mi/rounds/results/validation.csv": "19383397b12eddd445708a4ad3fce57605c30917239f1b59f4cd366019ef0c88"
+  }
+}

@@ -1,5 +1,17 @@
 # HeuristicEEG
 
+## PhysioNet-MI 四分类实验
+
+**EEG-HL 实测平衡准确率 64.61%**，95% 被试 bootstrap 区间为 58.66%–70.41%。使用全部 109 名被试、9,837 个四秒窗口，按 REVE 的 70 / 19 / 20 固定被试划分。测试前锁定程序和参数。REVE 与 MIND 的分数仅引用论文。
+
+HL 是用实验反馈改写和选择程序的学习范式。本次 EEG-HL 从 70 名训练者的错误中构造四分类规则，和下方早期 Shin 二分类及其跨库迁移实验分开报告。
+
+[实验报告与方法](physionet_mi/README.md) · [主图 PDF](physionet_mi/figures/physionet_mi.pdf) · [逐被试结果](physionet_mi/results/subjects.csv) · [混淆矩阵](physionet_mi/figures/confusion.png)
+
+![PhysioNet-MI 四分类实测与论文参考](physionet_mi/figures/physionet_mi.png)
+
+## Shin2017A 左右手运动想象实验
+
 用代码搜索左右手运动想象的解码规则。新解码器只用信号处理、统计量和闭式判别，独立推理只需 NumPy，LLM Token 消耗为零。灵感来自 [Learning Beyond Gradients](https://github.com/Trinkle23897/learning-beyond-gradients) 与 [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)。
 
 **Shin2017A 的 29 名被试、1,740 次试次上，预先指定的不限体积版达到 67.46%，原七个模型中最高的 EEGNeX 为 67.32%。** 四个预设档位中，5 KB 版观察值最高，为 **69.46%**。两项差异的区间都跨过零，尚无统计证据证明超过 EEGNeX。这个结果是当前预算下的实测表现，不能解释为性能上限。

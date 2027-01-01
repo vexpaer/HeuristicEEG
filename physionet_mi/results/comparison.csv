@@ -1,0 +1,6 @@
+model,training,origin,split,balanced_accuracy,reported_sd,ba_ci95_low,ba_ci95_high,source
+EEG-HL,Constructed rules,measured,fixed 70/19/20,0.6461139675283456,,0.5865846695606174,0.704055382961749,current experiment
+REVE-Base,Fine-tuned,literature,fixed 70/19/20,0.648,0.014,,,"REVE Table 3, NeurIPS 2025"
+REVE-Base,Frozen,literature,fixed 70/19/20,0.5371,0.0052,,,"REVE Table 3, NeurIPS 2025"
+MIND-EEG-Large,Full fine-tuning,literature,random subject-disjoint,0.614,,,,"Chen et al. Table 3, arXiv:2612.24072"
+MIND-EEG-Large,Linear probe,literature,random subject-disjoint,0.4658,,,,"Chen et al. Table 3, arXiv:2612.24072"

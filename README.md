@@ -10,6 +10,8 @@ HL 是用实验反馈改写和选择程序的学习范式。本次 EEG-HL 从 70
 
 ![PhysioNet-MI 四分类实测与论文参考](physionet_mi/figures/physionet_mi.png)
 
+**[六轮续研与逐人对比](physionet_mi/rounds/README.md)**　同一验证集上，平衡准确率从 57.09% 提高到 60.62%（+3.52 个百分点），19 人中有 15 人提高。新版没有重跑已使用的测试集，上方测试成绩属于原程序。
+
 ## Shin2017A 左右手运动想象实验
 
 用代码搜索左右手运动想象的解码规则。新解码器只用信号处理、统计量和闭式判别，独立推理只需 NumPy，LLM Token 消耗为零。灵感来自 [Learning Beyond Gradients](https://github.com/Trinkle23897/learning-beyond-gradients) 与 [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)。

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="560" viewBox="0 0 1460 560" role="img"><title>PhysioNet-MI balanced accuracy comparison</title><rect x="0" y="0" width="1460" height="560" fill="#ffffff"/><text x="32" y="54" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#202B35" >PhysioNet-MI · Four-class decoding</text>
+<line x1="500" y1="106" x2="500" y2="462" stroke="#E8EBEE" stroke-width="1.3"/>
+<text x="500" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#60676F" >0</text>
+<line x1="620.7894736842105" y1="106" x2="620.7894736842105" y2="462" stroke="#E8EBEE" stroke-width="1.3"/>
+<text x="620.7894736842105" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#60676F" >10</text>
+<line x1="741.578947368421" y1="106" x2="741.578947368421" y2="462" stroke="#E8EBEE" stroke-width="1.3"/>
+<text x="741.578947368421" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#60676F" >20</text>
+<line x1="862.3684210526316" y1="106" x2="862.3684210526316" y2="462" stroke="#E8EBEE" stroke-width="1.3"/>
+<text x="862.3684210526316" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#60676F" >30</text>
+<line x1="983.1578947368421" y1="106" x2="983.1578947368421" y2="462" stroke="#E8EBEE" stroke-width="1.3"/>
+<text x="983.1578947368421" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#60676F" >40</text>
+<line x1="1103.9473684210525" y1="106" x2="1103.9473684210525" y2="462" stroke="#E8EBEE" stroke-width="1.3"/>
+<text x="1103.9473684210525" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#60676F" >50</text>
+<line x1="1224.7368421052631" y1="106" x2="1224.7368421052631" y2="462" stroke="#E8EBEE" stroke-width="1.3"/>
+<text x="1224.7368421052631" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#60676F" >60</text>
+<line x1="1345.5263157894738" y1="106" x2="1345.5263157894738" y2="462" stroke="#E8EBEE" stroke-width="1.3"/>
+<text x="1345.5263157894738" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#60676F" >70</text>
+<text x="477" y="163" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end" fill="#242B32" >HL Best Test</text>
+<rect x="500" y="129" width="815.9132196662099" height="50" fill="#245B85"/>
+<text x="1326.91321966621" y="163" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#242B32" >67.55%</text>
+<text x="477" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="end" fill="#242B32" >REVE-Base (Fine-tuned)</text>
+<rect x="500" y="215" width="782.7157894736843" height="50" fill="#888F97"/>
+<text x="1293.7157894736843" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#242B32" >64.80%</text>
+<text x="477" y="335" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="end" fill="#242B32" >MIND-EEG-Large (Fine-tuned)</text>
+<rect x="500" y="301" width="741.6473684210528" height="50" fill="#B5BBC2"/>
+<text x="1252.6473684210528" y="335" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#242B32" >61.40%</text>
+<text x="477" y="421" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end" fill="#242B32" >HL Best Validation</text>
+<rect x="500" y="387" width="732.1681777800723" height="50" fill="#528CB2"/>
+<text x="1243.1681777800723" y="421" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#242B32" >60.62%</text>
+<line x1="500" y1="462" x2="1418" y2="462" stroke="#D1D5DA" stroke-width="1.3"/>
+<text x="959" y="535" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#505860" >Balanced accuracy (%)</text></svg>

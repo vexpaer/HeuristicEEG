@@ -1,4 +1,4 @@
-/.local/
+.local/
 __pycache__/
 *.py[cod]
 *.npz

@@ -1,5 +1,31 @@
 # EEG-HL 在 PhysioNet-MI 上的四分类实验
 
+[返回 HeuristicEEG](../README.md) · [Shin2017A 二分类](../shin2017a/README.md)
+
+## 总览：R1–R9 的完整程序探索
+
+50 个独立候选程序（51 个清单条目，去掉重复 carryover）。前期 Original、Revised、Integrated / Motor-focused 分别为 R1、R2、R3。
+
+![四分类 BA 对比](figures/ba_comparison.svg)
+
+![R1–R9 验证与测试曲线](figures/r1_r9_performance.svg)
+
+| 方案 | Validation BA | Test BA |
+|---|---:|---:|
+| 原始锁定程序（R3） | 57.09% | 64.61%（原始正式测试） |
+| HL Best Validation（R7.2） | **60.62%** | 66.99%（回顾性） |
+| HL Best Test（R7.3） | 60.38% | **67.55%**（回顾性） |
+| REVE-Base Fine-tuned | — | 64.80%（论文） |
+| MIND-EEG-Large Full fine-tuning | — | 61.40%（预印本） |
+
+R7.2 = `r7_pulses_24`，R7.3 = `r7_pulses_40`，编号按每轮清单顺序。Test 是冻结全部候选后对既有测试人群的回顾性分析，不用于重新选型。MIND 的被试划分不同，图中两条模型参考线均为文献值；不是统一重跑结果。折线按候选清单连接，不代表逐个程序的直接祖先关系。
+
+[完整候选数据](../results/visualization/candidate_metrics.csv) · [谱系](../results/visualization/candidate_lineage.csv) · [逐被试数据](../results/visualization/subject_metrics.csv) · [分析协议](../results/visualization/README.md) · [绘图源码](figures/render_overview.mjs)
+
+---
+
+## 原始正式实验
+
 **原始研究锁定后只运行了一个测试方案。** 在从未参与本次构造或选择的 20 名测试被试上，EEG-HL 的平衡准确率为 **64.61%**，95% 被试 bootstrap 区间 **58.66%–70.41%**。预测正确 1,165 / 1,803。REVE-Base 微调版论文值为 64.80%，点估计相差 −0.19 个百分点。没有共同的逐试次预测，无法从这个差值推断优劣或等效性。
 
 ![EEG-HL 实测、论文报告与逐被试分布](figures/physionet_mi.png)
@@ -48,7 +74,7 @@ REVE 数值及误差来自 [El Ouahidi 等，NeurIPS 2025，表 3 与附录 C.5]
 | **EEG-HL** | 该范式在四分类 EEG 上的实例。把运动想象分成三个相互补充的判断，构造信号证据，在训练被试内部识别系统性错误，再调整表达式和决策方式。 |
 | **EEG-HL Implementation** | 当前可执行版本。包含 68 种基础信号表示、表达式生成器、残差筛选与组合、33 个候选程序、锁定的程序图和数值参数。换实现或换数据集不改变上层范式。 |
 
-[Learning Beyond Gradients](https://github.com/Trinkle23897/learning-beyond-gradients) 和 [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) 启发了这个工作流。原仓库的 [search.py](../search.py) 通过验证错误重叠来组合程序，[学习记录](../study/memory.md) 则记录了观察、改写、保留与淘汰。本次沿用基于反馈修改程序的思想，把生成和编辑过程移到 70 名训练者内部，不继承旧 5 KB 模型或 Shin 的拟合系数。开发中有编程代理主动改写信号算法，也有确定性程序自动生成、筛选和重组表达式。推理时没有 LLM、神经网络、预训练权重或梯度优化。
+[Learning Beyond Gradients](https://github.com/Trinkle23897/learning-beyond-gradients) 和 [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) 启发了这个工作流。原仓库的 [search.py](../shin2017a/search.py) 通过验证错误重叠来组合程序，[学习记录](../shin2017a/study/memory.md) 则记录了观察、改写、保留与淘汰。本次沿用基于反馈修改程序的思想，把生成和编辑过程移到 70 名训练者内部，不继承旧 5 KB 模型或 Shin 的拟合系数。开发中有编程代理主动改写信号算法，也有确定性程序自动生成、筛选和重组表达式。推理时没有 LLM、神经网络、预训练权重或梯度优化。
 
 ### 第一次构造　把任务分解为三个判断
 

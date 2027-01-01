@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" role="img"><title>EEG-HL performance across R1–R9</title><rect x="0" y="0" width="1600" height="620" fill="#ffffff"/><text x="800" y="36" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#172431" >EEG-HL performance across R1–R9</text>
+<line x1="410" y1="73" x2="455" y2="73" stroke="#1F77B4" stroke-width="3"/>
+<text x="465" y="79" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#242B32" >Validation BA</text>
+<line x1="410" y1="103" x2="455" y2="103" stroke="#FF7F0E" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="465" y="109" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#242B32" >Test BA · retrospective</text>
+<line x1="810" y1="73" x2="855" y2="73" stroke="#1F77B4" stroke-width="3" stroke-dasharray="2 5"/>
+<text x="865" y="79" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#242B32" >REVE-Base fine-tuned · 64.8%</text>
+<line x1="810" y1="103" x2="855" y2="103" stroke="#1F77B4" stroke-width="3" stroke-dasharray="12 5 2 5"/>
+<text x="865" y="109" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#242B32" >MIND-EEG Large fine-tuned · 61.4%</text>
+<line x1="105" y1="488" x2="1575" y2="488" stroke="#E8EBEE" stroke-width="1"/>
+<text x="92" y="494" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#242B32" >30</text>
+<line x1="105" y1="401.5" x2="1575" y2="401.5" stroke="#E8EBEE" stroke-width="1"/>
+<text x="92" y="407.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#242B32" >40</text>
+<line x1="105" y1="315" x2="1575" y2="315" stroke="#E8EBEE" stroke-width="1"/>
+<text x="92" y="321" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#242B32" >50</text>
+<line x1="105" y1="228.5" x2="1575" y2="228.5" stroke="#E8EBEE" stroke-width="1"/>
+<text x="92" y="234.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#242B32" >60</text>
+<line x1="105" y1="142" x2="1575" y2="142" stroke="#E8EBEE" stroke-width="1"/>
+<text x="92" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#242B32" >70</text>
+<line x1="328.125" y1="142" x2="328.125" y2="488" stroke="#B7CBD7" stroke-width="1"/>
+<line x1="568.75" y1="142" x2="568.75" y2="488" stroke="#B7CBD7" stroke-width="1"/>
+<line x1="958.125" y1="142" x2="958.125" y2="488" stroke="#B7CBD7" stroke-width="1"/>
+<line x1="1023.75" y1="142" x2="1023.75" y2="488" stroke="#B7CBD7" stroke-width="1"/>
+<line x1="1089.375" y1="142" x2="1089.375" y2="488" stroke="#B7CBD7" stroke-width="1"/>
+<line x1="1176.875" y1="142" x2="1176.875" y2="488" stroke="#B7CBD7" stroke-width="1"/>
+<line x1="1286.25" y1="142" x2="1286.25" y2="488" stroke="#B7CBD7" stroke-width="1"/>
+<line x1="1483.125" y1="142" x2="1483.125" y2="488" stroke="#B7CBD7" stroke-width="1"/>
+<line x1="796.25" y1="142" x2="796.25" y2="488" stroke="#C4D6DF" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="105" y1="186.98000000000002" x2="1575" y2="186.98000000000002" stroke="#1F77B4" stroke-width="2.1" stroke-dasharray="2 5"/>
+<line x1="105" y1="216.39" x2="1575" y2="216.39" stroke="#1F77B4" stroke-width="2.1" stroke-dasharray="12 5 2 5"/>
+<polyline points="120.31,311.49 142.19,358.84 164.06,297.55 185.94,290.56 207.81,350.40 229.69,268.65 251.56,289.08 273.44,347.42 295.31,267.64 360.94,283.58 382.81,290.57 404.69,286.59 426.56,263.14 448.44,277.60 470.31,269.61 492.19,263.64 514.06,271.11 535.94,269.63 601.56,263.61 623.44,275.60 645.31,269.61 667.19,259.12 689.06,273.10 710.94,264.64 732.81,253.65 754.69,267.12 776.56,256.64 815.94,436.68 837.81,447.14 859.69,449.23 881.56,439.68 903.44,442.15 925.31,438.23 990.94,250.63 1056.56,241.15 1122.19,235.16 1144.06,418.67 1209.69,233.64 1231.56,223.18 1253.44,225.18 1319.06,281.58 1340.94,268.13 1362.81,384.24 1384.69,246.13 1406.56,230.16 1428.44,246.63 1450.31,231.15 1515.94,225.68 1537.81,232.15 1559.69,236.16" fill="none" stroke="#1F77B4" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="120.31,249.96 142.19,308.56 164.06,243.77 185.94,224.52 207.81,287.45 229.69,216.88 251.56,219.71 273.44,287.43 295.31,205.35 360.94,205.87 382.81,222.22 404.69,209.24 426.56,207.81 448.44,219.87 470.31,203.98 492.19,190.53 514.06,197.25 535.94,191.02 601.56,203.02 623.44,215.04 645.31,204.95 667.19,208.78 689.06,214.07 710.94,201.10 732.81,188.61 754.69,203.98 776.56,188.62 815.94,404.05 837.81,422.82 859.69,416.07 881.56,410.35 903.44,420.96 925.31,407.40 990.94,186.71 1056.56,164.19 1122.19,167.56 1144.06,410.18 1209.69,176.65 1231.56,168.02 1253.44,163.21 1319.06,206.85 1340.94,205.40 1362.81,332.49 1384.69,163.22 1406.56,166.60 1428.44,167.07 1450.31,164.68 1515.94,163.22 1537.81,168.02 1559.69,163.72" fill="none" stroke="#FF7F0E" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="10 6"/>
+<line x1="105" y1="142" x2="105" y2="488" stroke="#202020" stroke-width="1.4"/>
+<line x1="105" y1="488" x2="1575" y2="488" stroke="#202020" stroke-width="1.4"/>
+<text x="32" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#242B32" transform="rotate(-90 32 315)">Balanced accuracy (%)</text>
+<line x1="207.8125" y1="488" x2="207.8125" y2="493" stroke="#202020" stroke-width="1"/>
+<text x="207.8125" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#242B32" >R1</text>
+<text x="207.8125" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#242B32" >(n=9)</text>
+<line x1="448.4375" y1="488" x2="448.4375" y2="493" stroke="#202020" stroke-width="1"/>
+<text x="448.4375" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#242B32" >R2</text>
+<text x="448.4375" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#242B32" >(n=9)</text>
+<line x1="763.4375" y1="488" x2="763.4375" y2="493" stroke="#202020" stroke-width="1"/>
+<text x="763.4375" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#242B32" >R3</text>
+<text x="763.4375" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#242B32" >(n=15)</text>
+<line x1="990.9375" y1="488" x2="990.9375" y2="493" stroke="#202020" stroke-width="1"/>
+<text x="990.9375" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#242B32" >R4</text>
+<text x="990.9375" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#242B32" >(n=1)</text>
+<line x1="1056.5625" y1="488" x2="1056.5625" y2="493" stroke="#202020" stroke-width="1"/>
+<text x="1056.5625" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#242B32" >R5</text>
+<text x="1056.5625" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#242B32" >(n=1)</text>
+<line x1="1133.125" y1="488" x2="1133.125" y2="493" stroke="#202020" stroke-width="1"/>
+<text x="1133.125" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#242B32" >R6</text>
+<text x="1133.125" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#242B32" >(n=2)</text>
+<line x1="1231.5625" y1="488" x2="1231.5625" y2="493" stroke="#202020" stroke-width="1"/>
+<text x="1231.5625" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#242B32" >R7</text>
+<text x="1231.5625" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#242B32" >(n=3)</text>
+<line x1="1384.6875" y1="488" x2="1384.6875" y2="493" stroke="#202020" stroke-width="1"/>
+<text x="1384.6875" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#242B32" >R8</text>
+<text x="1384.6875" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#242B32" >(n=7)</text>
+<line x1="1537.8125" y1="488" x2="1537.8125" y2="493" stroke="#202020" stroke-width="1"/>
+<text x="1537.8125" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#242B32" >R9</text>
+<text x="1537.8125" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#242B32" >(n=3)</text>
+<text x="840" y="563" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#242B32" >Development round</text>
+<text x="800" y="590" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#242B32" >Candidate-menu order; lines do not represent parent–child ancestry. R3 includes 9 integrated and 6 motor-focused programs.</text>
+<text x="800" y="608" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#242B32" >Published model scores are references; HL test results are retrospective.</text></svg>

@@ -22,6 +22,12 @@ R7.2 = `r7_pulses_24`，R7.3 = `r7_pulses_40`，编号按每轮清单顺序。Te
 
 [完整候选数据](../results/visualization/candidate_metrics.csv) · [谱系](../results/visualization/candidate_lineage.csv) · [逐被试数据](../results/visualization/subject_metrics.csv) · [分析协议](../results/visualization/README.md) · [绘图源码](figures/render_overview.mjs)
 
+## 最佳验证集程序的工作原理
+
+![Pulse-aware EEG decoding](figures/hl_pulse_decoder.svg)
+
+验证集选中的 `r7_pulses_24` 使用 47 种信号视图、三个判别轴及每轴 24 条启发式表达式。共有 50,874 个数值参数（含偏置），FP64 视图系数 406,392 字节，紧凑 JSON 程序图（含组合权重与偏置）3,861 字节，两者合计 410,253 字节（约 410 KB），不含通用信号处理和推理源码及运行时依赖。该无神经网络的解码器在验证集取得 60.62% BA，在回顾性测试中取得 66.99% BA，推理不调用 LLM。图中波形仅为机制示意。
+
 ---
 
 ## 原始正式实验

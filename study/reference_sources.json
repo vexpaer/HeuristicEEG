@@ -1,0 +1,11 @@
+{
+  "shin2018_unimodal/run.py": "afaf34ab6c3042215057db3ed81951160ba309e40b5353b2ed62fdcb94ddd7f5",
+  "buccino_unimodal/models.py": "de6b7acf41a25009d0ceac36de13c1f3c3c6335d9072a9129ecca148a93b6aea",
+  "buccino_unimodal/run.py": "eb635bd84816972596de4da543a7d6a4cc1296aae07e33acb016357fd8e642af",
+  "eegnet_baseline/model.py": "cfdb2cf7e615de178e6ae281df3bf54aac0beb4bebdbd812d124584cf70c5e47",
+  "svm_baseline/features.py": "c53fe3373765ff69e6d211978ca2d65df7c8a96eda15457cc7926a7aff72238b",
+  "external_code/EEG-fNIRS-模型代码包/preprocessing/signal_sampling.py": "152da42a4a67f6ccc166942f2e3153dea5c3ed8e1f3d6e8deead7cbaac63912a",
+  "shin2017_unimodal/run.py": "c878f56584c0558546bb5307c467d4b81767c3b1713fa6b461b6d0e771b97b8c",
+  "external_code/EEG-fNIRS-模型代码包/preprocessing/run_shin2017_preprocess.py": "9525cc8790affa6e5372ac7e6206242a6e8e77fc9cb2c1d8d4ae950e6f3f2a24",
+  "outputs/Shin2017_Shin2018_五折被试划分.zip": "5fed833e9c20b7be497d27620044d40555cacbd8dba56ebb0d3f9239fec79eb9"
+}

@@ -1,0 +1,86 @@
+{
+  "eeg_svm": {
+    "metrics": {
+      "accuracy": 0.57,
+      "balanced_accuracy": 0.5700000000000001,
+      "macro_auc_ovr": 0.5992222222222222,
+      "macro_f1": 0.5561468500189239,
+      "kappa": 0.14
+    },
+    "sha256": "778c4824d89151e3ddc8346be783c859637749793f73774323b8e53efeb13996",
+    "selected": 10.0,
+    "archive_bytes": 1240381
+  },
+  "eeg_tangent": {
+    "metrics": {
+      "accuracy": 0.48,
+      "balanced_accuracy": 0.48,
+      "macro_auc_ovr": 0.5122666666666666,
+      "macro_f1": 0.47997688786168274,
+      "kappa": -0.040000000000000036
+    },
+    "sha256": "b130de53f24ce8f4d4313875554ec38c3a5bda8b73ae419c88ec77a84c9b0b21",
+    "selected": 10.0,
+    "archive_bytes": 23729
+  },
+  "eegnet": {
+    "metrics": {
+      "accuracy": 0.6566666666666666,
+      "balanced_accuracy": 0.6566666666666667,
+      "macro_auc_ovr": 0.7227555555555556,
+      "macro_f1": 0.6563573883161512,
+      "kappa": 0.31333333333333335
+    },
+    "sha256": "82cff5a4f0468bea5fd412efa8a42d46785991e9e25a81b483e33dd395d1413c",
+    "selected": 0.003,
+    "archive_bytes": 25269
+  },
+  "shallow": {
+    "metrics": {
+      "accuracy": 0.58,
+      "balanced_accuracy": 0.5800000000000001,
+      "macro_auc_ovr": 0.6182666666666666,
+      "macro_f1": 0.5763091822094691,
+      "kappa": 0.16000000000000003
+    },
+    "sha256": "c1e125dc252b43e66e4d83e647b2bb64f9a361bc6ec300a8d443582d6d8c7a26",
+    "selected": 0.001,
+    "archive_bytes": 325493
+  },
+  "deep": {
+    "metrics": {
+      "accuracy": 0.6133333333333333,
+      "balanced_accuracy": 0.6133333333333333,
+      "macro_auc_ovr": 0.685911111111111,
+      "macro_f1": 0.5923913043478262,
+      "kappa": 0.22666666666666668
+    },
+    "sha256": "770ef2235b69cc6d5aada7df44140ca700a2acf4a87fbd4eaa544fe0f174be81",
+    "selected": 0.003,
+    "archive_bytes": 891701
+  },
+  "eeg_conformer": {
+    "metrics": {
+      "accuracy": 0.58,
+      "balanced_accuracy": 0.5800000000000001,
+      "macro_auc_ovr": 0.6136444444444444,
+      "macro_f1": 0.5777291210509854,
+      "kappa": 0.16000000000000003
+    },
+    "sha256": "3e98dd2f528c47ee90d3a834e188f4b6e037ee56aec1904a2ed6571e5e8baf81",
+    "selected": 0.001,
+    "archive_bytes": 8158596
+  },
+  "eegnex": {
+    "metrics": {
+      "accuracy": 0.6633333333333333,
+      "balanced_accuracy": 0.6633333333333333,
+      "macro_auc_ovr": 0.7357777777777779,
+      "macro_f1": 0.6596996821617493,
+      "kappa": 0.32666666666666666
+    },
+    "sha256": "1371292c0400908c5b3f13a5297200e562ca84e4f1f1328a67cbe0309f46dddf",
+    "selected": 0.0003,
+    "archive_bytes": 241077
+  }
+}

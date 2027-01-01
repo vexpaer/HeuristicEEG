@@ -1,0 +1,8 @@
+# Retrospective test analysis
+
+This follow-up starts at 4058afa131255ca807e8cc31c6d152397786fdbd. The two completed studies retain their historical records. This separate analysis reuses S090–109, whose outcomes are already known for the original incumbent. These participants are **not an untouched holdout** for this analysis.
+
+* Keep all 33 early and 18 subsequent menu entries. The second menu contains the exact original incumbent. Evaluate the 50 distinct graphs with their frozen weights once each in the combined table. Keep both entry IDs with one shared canonical ID. Neither counting nor inference treats that reference as a new program.
+* The only historical selections are integrated_24_contrast (first menu) and r7_pulses_24 (second menu). No changes to methods, selection, thresholds, reporting set, incumbents or program parameters based on test results. No new winner or test ranking.
+* Verify the old lock, later seal, selection, exact graph and weight fingerprints and both development replays before scoring. Score only the 49 missing columns and read the other from the archived predictions. Store all added decisions in source-menu order. Inputs are independently preprocessed four-second EEG windows without subject, run, time, label or other trials supplied to the decoder.
+* Use the same pooled four-class mean recall, accuracy, macro-F1, weighted F1, kappa and class recalls for all programs. Use identical definitions per participant. Keep nested outer-fold results separate from fitted construction scores. No additional program selection follows this descriptive analysis.

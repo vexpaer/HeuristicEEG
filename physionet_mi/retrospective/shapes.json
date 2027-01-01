@@ -1,0 +1,26 @@
+{
+  "car_median": [
+    127,
+    3
+  ],
+  "car_visual": [
+    361,
+    3
+  ],
+  "lap_broad": [
+    232,
+    3
+  ],
+  "lap_joint": [
+    694,
+    3
+  ],
+  "lap_median": [
+    127,
+    3
+  ],
+  "strip_curvature": [
+    25,
+    3
+  ]
+}

@@ -1,0 +1,670 @@
+{
+  "hands": [
+    {
+      "term": [
+        "confirm",
+        0,
+        "cue_odd",
+        "car_slow"
+      ],
+      "gain": 0.3142722775213492,
+      "residual": 0.15136271417581218
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_slope"
+      ],
+      "gain": 0.07392902698784437,
+      "residual": 0.14529880298349193
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "car_change"
+      ],
+      "gain": 0.05320771695400553,
+      "residual": 0.14183432652686598
+    },
+    {
+      "term": [
+        "switch",
+        0,
+        "cue_adapt",
+        "cue_amplitude"
+      ],
+      "gain": 0.04419433760984388,
+      "residual": 0.13851584890671828
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "surface_profile"
+      ],
+      "gain": 0.03584726261907003,
+      "residual": 0.1364983555343233
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "cue_flash"
+      ],
+      "gain": 0.03147020817907266,
+      "residual": 0.13407602811410377
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "car_mu"
+      ],
+      "gain": 0.02017381091023995,
+      "residual": 0.1333826653695962
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "cue_product"
+      ],
+      "gain": 0.02045111689670626,
+      "residual": 0.13278008734453578
+    },
+    {
+      "term": [
+        "switch",
+        0,
+        "cue_front",
+        "lap_change"
+      ],
+      "gain": 0.019672805024852934,
+      "residual": 0.1322122433543071
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "cue_adapt"
+      ],
+      "gain": 0.018146460961129218,
+      "residual": 0.13066848178081003
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "lap_visual"
+      ],
+      "gain": 0.01509458819948188,
+      "residual": 0.13025508867629534
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "surface_curvature"
+      ],
+      "gain": 0.013724370539179827,
+      "residual": 0.1298467219898522
+    },
+    {
+      "term": [
+        "switch",
+        0,
+        "cue_reverse",
+        "cue_fold"
+      ],
+      "gain": 0.012928815310701818,
+      "residual": 0.12946564574798028
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "car_central"
+      ],
+      "gain": 0.01145355719749442,
+      "residual": 0.12911946216208348
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_central"
+      ],
+      "gain": 0.011968711842562669,
+      "residual": 0.12876987118210162
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_low"
+      ],
+      "gain": 0.010612685513490138,
+      "residual": 0.1285386359935014
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "car_low"
+      ],
+      "gain": 0.010936374177481625,
+      "residual": 0.1282411603992088
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "car_slope"
+      ],
+      "gain": 0.00923582014276066,
+      "residual": 0.12801400013618774
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_change"
+      ],
+      "gain": 0.008672657247408778,
+      "residual": 0.12784580120717534
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "surface_edges"
+      ],
+      "gain": 0.008315886238075585,
+      "residual": 0.1277166288557273
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "car_post"
+      ],
+      "gain": 0.0085145624025972,
+      "residual": 0.12757078327007865
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "motor_rank"
+      ],
+      "gain": 0.007883866720725234,
+      "residual": 0.12736780804525852
+    },
+    {
+      "term": [
+        "switch",
+        0,
+        "cue_odd",
+        "cue_polarity"
+      ],
+      "gain": 0.0072703089587907,
+      "residual": 0.12723270919634022
+    },
+    {
+      "term": [
+        "saturate",
+        0,
+        "car_slow"
+      ],
+      "gain": 0.00719094363029473,
+      "residual": 0.1269452705316992
+    }
+  ],
+  "bilateral": [
+    {
+      "term": [
+        "confirm",
+        1,
+        "car_onset",
+        "cue_reverse"
+      ],
+      "gain": 0.21178779336704776,
+      "residual": 0.2052104686954569
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "surface_profile"
+      ],
+      "gain": 0.11748879124439374,
+      "residual": 0.19014874976329185
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "lap_slope"
+      ],
+      "gain": 0.05787725441388333,
+      "residual": 0.18531165584106876
+    },
+    {
+      "term": [
+        "switch",
+        1,
+        "cue_reverse",
+        "cue_fold"
+      ],
+      "gain": 0.04979878458711808,
+      "residual": 0.18203914127045698
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "car_change"
+      ],
+      "gain": 0.036454766766933065,
+      "residual": 0.18015229600033644
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "cue_vflash"
+      ],
+      "gain": 0.03219944298130896,
+      "residual": 0.1779595482607571
+    },
+    {
+      "term": [
+        "switch",
+        1,
+        "cue_flash",
+        "cue_polarity"
+      ],
+      "gain": 0.024806131036793334,
+      "residual": 0.17688706742650692
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "lap_mu"
+      ],
+      "gain": 0.02101821843994736,
+      "residual": 0.17605926680148787
+    },
+    {
+      "term": [
+        "saturate",
+        1,
+        "cue_amplitude"
+      ],
+      "gain": 0.019329453389347526,
+      "residual": 0.17550672003875473
+    },
+    {
+      "term": [
+        "switch",
+        1,
+        "cue_even",
+        "car_change"
+      ],
+      "gain": 0.01763879098695842,
+      "residual": 0.17499478009760017
+    },
+    {
+      "term": [
+        "saturate",
+        1,
+        "lap_slow"
+      ],
+      "gain": 0.01613101428777155,
+      "residual": 0.17452553938297227
+    },
+    {
+      "term": [
+        "switch",
+        1,
+        "car_onset",
+        "cue_product"
+      ],
+      "gain": 0.014988414634889455,
+      "residual": 0.17408741803515587
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "cue_odd"
+      ],
+      "gain": 0.013635671993768668,
+      "residual": 0.1737322740750894
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "strip_recurrence"
+      ],
+      "gain": 0.013689092821120004,
+      "residual": 0.17336811636351562
+    },
+    {
+      "term": [
+        "saturate",
+        1,
+        "surface_curvature"
+      ],
+      "gain": 0.0134860639539991,
+      "residual": 0.1730482312362432
+    },
+    {
+      "term": [
+        "saturate",
+        1,
+        "cue_adapt"
+      ],
+      "gain": 0.013674759152997824,
+      "residual": 0.17256168969091992
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "car_post"
+      ],
+      "gain": 0.011998932763407293,
+      "residual": 0.17225722506813076
+    },
+    {
+      "term": [
+        "saturate",
+        1,
+        "cue_posterior"
+      ],
+      "gain": 0.011204567789734457,
+      "residual": 0.1716470637029093
+    },
+    {
+      "term": [
+        "saturate",
+        1,
+        "lap_visual"
+      ],
+      "gain": 0.014114899675968311,
+      "residual": 0.17099124212698624
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "strip_shape"
+      ],
+      "gain": 0.010285505090524954,
+      "residual": 0.170764798870262
+    },
+    {
+      "term": [
+        "saturate",
+        1,
+        "cue_dominance"
+      ],
+      "gain": 0.008922356141268326,
+      "residual": 0.1706229904252969
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "cue_product"
+      ],
+      "gain": 0.008276480339417715,
+      "residual": 0.17048584100572722
+    },
+    {
+      "term": [
+        "switch",
+        1,
+        "cue_adapt",
+        "cue_polarity"
+      ],
+      "gain": 0.008009155910172186,
+      "residual": 0.17030881181311944
+    },
+    {
+      "term": [
+        "saturate",
+        1,
+        "lap_change"
+      ],
+      "gain": 0.007501542953701675,
+      "residual": 0.17018858141421575
+    }
+  ],
+  "family": [
+    {
+      "term": [
+        "consensus",
+        0,
+        "cue_adapt",
+        "cue_reverse"
+      ],
+      "gain": 0.21971937496806315,
+      "residual": 0.20081605076821588
+    },
+    {
+      "term": [
+        "saturate",
+        2,
+        "cue_amplitude"
+      ],
+      "gain": 0.08716100143609358,
+      "residual": 0.18904445466289901
+    },
+    {
+      "term": [
+        "saturate",
+        2,
+        "cue_front"
+      ],
+      "gain": 0.0593297950651834,
+      "residual": 0.1848163706190821
+    },
+    {
+      "term": [
+        "dominance",
+        0,
+        "car_slow",
+        "car_onset"
+      ],
+      "gain": 0.05387362676383758,
+      "residual": 0.17997903613759195
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "car_change"
+      ],
+      "gain": 0.04306221509414141,
+      "residual": 0.1775539154099703
+    },
+    {
+      "term": [
+        "amplitude",
+        0,
+        "motor_rank"
+      ],
+      "gain": 0.03529914159682207,
+      "residual": 0.1756556993023944
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "lap_slope"
+      ],
+      "gain": 0.032125235905546376,
+      "residual": 0.17405024238350322
+    },
+    {
+      "term": [
+        "amplitude",
+        1,
+        "car_motor"
+      ],
+      "gain": 0.02619199508285121,
+      "residual": 0.17306284705438607
+    },
+    {
+      "term": [
+        "saturate",
+        2,
+        "cue_polarity"
+      ],
+      "gain": 0.02542064069499797,
+      "residual": 0.1713532098872125
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "surface_peaks"
+      ],
+      "gain": 0.022839770418890393,
+      "residual": 0.1705654721106488
+    },
+    {
+      "term": [
+        "amplitude",
+        1,
+        "surface_shape"
+      ],
+      "gain": 0.021196179441102685,
+      "residual": 0.16984551720627872
+    },
+    {
+      "term": [
+        "amplitude",
+        0,
+        "surface_contrast"
+      ],
+      "gain": 0.019572179534792213,
+      "residual": 0.16908770841145637
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "car_slow"
+      ],
+      "gain": 0.01870055615721519,
+      "residual": 0.1684755062333401
+    },
+    {
+      "term": [
+        "amplitude",
+        0,
+        "lap_visual"
+      ],
+      "gain": 0.017759410017850624,
+      "residual": 0.16795871482334326
+    },
+    {
+      "term": [
+        "amplitude",
+        0,
+        "car_mu"
+      ],
+      "gain": 0.017337652949925227,
+      "residual": 0.16746016494556393
+    },
+    {
+      "term": [
+        "amplitude",
+        1,
+        "cue_adapt"
+      ],
+      "gain": 0.016715817133528387,
+      "residual": 0.16695531559748564
+    },
+    {
+      "term": [
+        "amplitude",
+        0,
+        "car_change"
+      ],
+      "gain": 0.013814360248482952,
+      "residual": 0.16665080562860407
+    },
+    {
+      "term": [
+        "saturate",
+        2,
+        "lap_change"
+      ],
+      "gain": 0.012735892485394851,
+      "residual": 0.1662910316762576
+    },
+    {
+      "term": [
+        "amplitude",
+        1,
+        "cue_product"
+      ],
+      "gain": 0.011645879168542213,
+      "residual": 0.16603752313965187
+    },
+    {
+      "term": [
+        "amplitude",
+        1,
+        "cue_vflash"
+      ],
+      "gain": 0.011743727731126957,
+      "residual": 0.1657747638298012
+    },
+    {
+      "term": [
+        "amplitude",
+        0,
+        "cue_vflash"
+      ],
+      "gain": 0.011659032998807406,
+      "residual": 0.16553272799928143
+    },
+    {
+      "term": [
+        "amplitude",
+        0,
+        "lap_slope"
+      ],
+      "gain": 0.01134824187287954,
+      "residual": 0.16527715312481134
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "cue_adapt"
+      ],
+      "gain": 0.011575899413354827,
+      "residual": 0.1649556214052846
+    },
+    {
+      "term": [
+        "consensus",
+        0,
+        "cue_odd",
+        "car_slow"
+      ],
+      "gain": 0.01082194523391558,
+      "residual": 0.16441512743779868
+    }
+  ]
+}

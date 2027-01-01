@@ -1,0 +1,440 @@
+{
+  "hands": [
+    {
+      "term": [
+        "response",
+        0,
+        "car_onset"
+      ],
+      "gain": 0.2974785062663646,
+      "residual": 0.16162111926662787
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_slope"
+      ],
+      "gain": 0.0842132041963681,
+      "residual": 0.1541870539132337
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "car_change"
+      ],
+      "gain": 0.06211824320507939,
+      "residual": 0.14971283031629828
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "car_slow"
+      ],
+      "gain": 0.05367933522487269,
+      "residual": 0.1427723709865442
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "car_mu"
+      ],
+      "gain": 0.032127295327644544,
+      "residual": 0.1411320311467697
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_votes"
+      ],
+      "gain": 0.01752821110611301,
+      "residual": 0.14036077914802197
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_visual"
+      ],
+      "gain": 0.014554024720762412,
+      "residual": 0.13998380208085726
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "car_central"
+      ],
+      "gain": 0.014470915033763264,
+      "residual": 0.13937293619290755
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_central"
+      ],
+      "gain": 0.01764002083316994,
+      "residual": 0.13863391901417568
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_low"
+      ],
+      "gain": 0.011769398205121137,
+      "residual": 0.13836907946205074
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "car_slope"
+      ],
+      "gain": 0.011270000202830099,
+      "residual": 0.13804012000838284
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "car_low"
+      ],
+      "gain": 0.010675583823834262,
+      "residual": 0.13775020953959893
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_change"
+      ],
+      "gain": 0.009493445690257153,
+      "residual": 0.13753376223066843
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "car_post"
+      ],
+      "gain": 0.006714898174030518,
+      "residual": 0.13744445875928135
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "lap_slow"
+      ],
+      "gain": 0.004516019391478598,
+      "residual": 0.13734187966917075
+    },
+    {
+      "term": [
+        "response",
+        0,
+        "car_median"
+      ],
+      "gain": 0.003619936366430923,
+      "residual": 0.13724173197675618
+    }
+  ],
+  "bilateral": [
+    {
+      "term": [
+        "response",
+        1,
+        "car_onset"
+      ],
+      "gain": 0.20735110821656408,
+      "residual": 0.20706730516725613
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "lap_slope"
+      ],
+      "gain": 0.10528877901349777,
+      "residual": 0.19423927568423868
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "lap_mu"
+      ],
+      "gain": 0.04458725138085489,
+      "residual": 0.19086948388360964
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "car_change"
+      ],
+      "gain": 0.03545682882809252,
+      "residual": 0.18916663287792615
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "car_slow"
+      ],
+      "gain": 0.033111438463703464,
+      "residual": 0.18750761027524399
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "lap_visual"
+      ],
+      "gain": 0.029505799310269126,
+      "residual": 0.1858936039377039
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "car_votes"
+      ],
+      "gain": 0.017084713017326243,
+      "residual": 0.1853167084446252
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "car_broad"
+      ],
+      "gain": 0.009393954106654927,
+      "residual": 0.18504762918046708
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "lap_change"
+      ],
+      "gain": 0.00864524533380999,
+      "residual": 0.18488869998487947
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "lap_joint"
+      ],
+      "gain": 0.006894211896202507,
+      "residual": 0.18464621696235264
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "lap_low"
+      ],
+      "gain": 0.00601781619252091,
+      "residual": 0.18457957712967774
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "car_post"
+      ],
+      "gain": 0.00607434756041912,
+      "residual": 0.1845145679815953
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "car_power"
+      ],
+      "gain": 0.004540217503309496,
+      "residual": 0.18435921207996794
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "car_slope"
+      ],
+      "gain": 0.005537445953494317,
+      "residual": 0.18419446149712926
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "car_beta"
+      ],
+      "gain": 0.00436639104845102,
+      "residual": 0.1841047862533358
+    },
+    {
+      "term": [
+        "response",
+        1,
+        "lap_broad"
+      ],
+      "gain": 0.003443187784739974,
+      "residual": 0.1839398371070064
+    }
+  ],
+  "family": [
+    {
+      "term": [
+        "response",
+        2,
+        "car_change"
+      ],
+      "gain": 0.10615858323996562,
+      "residual": 0.23726462910442053
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "car_power"
+      ],
+      "gain": 0.0634910633457129,
+      "residual": 0.2324885743573111
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "car_slow"
+      ],
+      "gain": 0.050792681942052983,
+      "residual": 0.22932318495304058
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "car_onset"
+      ],
+      "gain": 0.034957218042730664,
+      "residual": 0.22745494548483697
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "lap_change"
+      ],
+      "gain": 0.026612786350562467,
+      "residual": 0.2261012881766318
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "lap_slope"
+      ],
+      "gain": 0.01920179540808019,
+      "residual": 0.22532127174741662
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "car_low"
+      ],
+      "gain": 0.011288371562414145,
+      "residual": 0.22508011319751217
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "car_visual"
+      ],
+      "gain": 0.010951860187282144,
+      "residual": 0.22478722723978936
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "car_post"
+      ],
+      "gain": 0.008159143212227648,
+      "residual": 0.22466111256060572
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "lap_votes"
+      ],
+      "gain": 0.0067666597944663134,
+      "residual": 0.22455767039315305
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "lap_median"
+      ],
+      "gain": 0.00882611719756108,
+      "residual": 0.22408002792875872
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "lap_joint"
+      ],
+      "gain": 0.0086326308218382,
+      "residual": 0.22394360358232288
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "lap_beta"
+      ],
+      "gain": 0.006437402308692136,
+      "residual": 0.2237443982105219
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "car_central"
+      ],
+      "gain": 0.006118088930949078,
+      "residual": 0.22366013035722396
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "car_beta"
+      ],
+      "gain": 0.005723299536017871,
+      "residual": 0.22343443638116472
+    },
+    {
+      "term": [
+        "response",
+        2,
+        "lap_low"
+      ],
+      "gain": 0.003733415108305873,
+      "residual": 0.22335605099731412
+    }
+  ]
+}

@@ -1,7 +1,6 @@
 """Fit local evidence on train only. Cross-fit all construction feedback by participant."""
 
 import json
-from pathlib import Path
 import numpy as np
 from scipy.linalg import solve
 from sklearn.metrics import balanced_accuracy_score as ba

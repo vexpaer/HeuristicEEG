@@ -1,0 +1,13 @@
+/.local/
+__pycache__/
+*.py[cod]
+*.npz
+*.npy
+*.edf*
+*.mat
+*.pt
+*.zip
+*.log
+.venv/
+.pytest_cache/
+.ruff_cache/

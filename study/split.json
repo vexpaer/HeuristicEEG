@@ -1,0 +1,470 @@
+{
+  "folds": [
+    {
+      "train": [
+        "S03",
+        "S04",
+        "S07",
+        "S08",
+        "S10",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "validation": [
+        "S02",
+        "S05",
+        "S09"
+      ],
+      "test": [
+        "S01",
+        "S06",
+        "S11",
+        "S16",
+        "S21",
+        "S26"
+      ]
+    },
+    {
+      "train": [
+        "S01",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S28",
+        "S29"
+      ],
+      "validation": [
+        "S03",
+        "S06",
+        "S10"
+      ],
+      "test": [
+        "S02",
+        "S07",
+        "S12",
+        "S17",
+        "S22",
+        "S27"
+      ]
+    },
+    {
+      "train": [
+        "S01",
+        "S02",
+        "S05",
+        "S06",
+        "S09",
+        "S10",
+        "S12",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S29"
+      ],
+      "validation": [
+        "S04",
+        "S07",
+        "S11"
+      ],
+      "test": [
+        "S03",
+        "S08",
+        "S13",
+        "S18",
+        "S23",
+        "S28"
+      ]
+    },
+    {
+      "train": [
+        "S01",
+        "S02",
+        "S03",
+        "S06",
+        "S07",
+        "S10",
+        "S11",
+        "S13",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S25",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "validation": [
+        "S05",
+        "S08",
+        "S12"
+      ],
+      "test": [
+        "S04",
+        "S09",
+        "S14",
+        "S19",
+        "S24",
+        "S29"
+      ]
+    },
+    {
+      "train": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S14",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S26",
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "validation": [
+        "S06",
+        "S09",
+        "S13"
+      ],
+      "test": [
+        "S05",
+        "S10",
+        "S15",
+        "S20",
+        "S25"
+      ]
+    }
+  ],
+  "channels": [
+    "F7",
+    "AFF5h",
+    "F3",
+    "AFp1",
+    "AFp2",
+    "AFF6h",
+    "F4",
+    "F8",
+    "AFF1h",
+    "AFF2h",
+    "Cz",
+    "Pz",
+    "FCC5h",
+    "FCC3h",
+    "CCP5h",
+    "CCP3h",
+    "T7",
+    "P7",
+    "P3",
+    "PPO1h",
+    "POO1",
+    "POO2",
+    "PPO2h",
+    "P4",
+    "FCC4h",
+    "FCC6h",
+    "CCP4h",
+    "CCP6h",
+    "P8",
+    "T8"
+  ],
+  "subjects": {
+    "S01": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "280b84b55169924848c41d0cb2fbe57775b0c92bf19672a7b6287a72c6347be0"
+    },
+    "S02": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "1147307987e7a0e5979dc06cd5848d7f0caaa4eec4d814a47b4b3ca2d6da82b2"
+    },
+    "S03": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "2a48fbb3df2e93d8efc0be4b69c8b2fe334f19804948df06681d7577d5487eb7"
+    },
+    "S04": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "64f3e53f0816678e700510834e06269ff6fcc1abc33436127e77b429156cfb06"
+    },
+    "S05": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "eeb855c847e44d689655f1ed7a83b8d15cbe869ac49db2d4eec9b45c6fe29714"
+    },
+    "S06": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "40f0119866f1b5615e2ec9bf6a39504a83064b8a44a60c96a40166407c69ff79"
+    },
+    "S07": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "64b9f13a7e40dba1fa6bea20f9dec5f3359b111d805e8e48e82afaff9b4151b5"
+    },
+    "S08": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "40a667dcb586a6b3eaf47ef153ee36cb78ad228ee4da9dfcd7c953ff012bf230"
+    },
+    "S09": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "0ff526638616d6eafd56a4ae742c5ee966e1833ede2e3f2a204cf9c0dcdf0de5"
+    },
+    "S10": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "8c560c51cfabe714058a62b45413f50e6ec41b97b5039bcda40051ec8a363a84"
+    },
+    "S11": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "51921f9f95f7b368904eb439a2a8fabb8e0cf88feea019d324b88cd582afb002"
+    },
+    "S12": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "b3ef2a4468254262e6e64fd63cd9410d5ebf1cb11be092267e6115e26bb8e3ee"
+    },
+    "S13": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "13690e7b6a7fabefbdeee02bd7ec75a1499b338f200ac2c802b2d67a8c07ef21"
+    },
+    "S14": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "c8ee2d53eba4e79b6dd6b90e03c9a3ce15479a2dff9962429c3686df388eb47c"
+    },
+    "S15": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "3e760a24d1052d93f5bd7ddb27a19b8df5916a596335cdb0d246acbd1830ca95"
+    },
+    "S16": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "14b463806d326c7c984e61ae4575728da2dcf9704d158709eb8a7fe0a2b51300"
+    },
+    "S17": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "3a6c998a217969df9970f074a9b74b72ef9952e18f8c78dd5c816cce8ecc1be9"
+    },
+    "S18": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "3f5219d0da433cf56612e231a42fda367f93e4a2f7d87beadd15dc8cd64f424b"
+    },
+    "S19": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "375b197d366a5f8bbac9ac46b2b0fe91a615bbec46791501de35f03681e089f8"
+    },
+    "S20": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "72ff0bd56266666b55aea4f74dda6a4722697d645f42716d2a367b9885f9bf39"
+    },
+    "S21": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "6d8e532dd51d354c7465f113085009d6b63c0a808a7e4ba862a962de6cf679a8"
+    },
+    "S22": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "444801165262bcb13e33a0188c614bceb64c96c1a803e24e7e5679449d642119"
+    },
+    "S23": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "d30fc3730f0714adb74fc5fbc25bf86a180509592982b29d7ccd8d0c7f250c07"
+    },
+    "S24": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "bee00808b0e6a3e481b71eef9f8665d0ebc652288f563b451626025b4610385b"
+    },
+    "S25": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "2ab5dda76af0c08b72e15235f1d0b69896def00549792b75f95d62cda8e8f25c"
+    },
+    "S26": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "20f30fc83ab02cf8e191bf5cf3001e0395c7a96868e7bc73d4bb81ac1394c9b0"
+    },
+    "S27": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "671492d1dd927fbb1c78e0c3af47ea2f0e1e1150d663aaa6c2c4912c807d435b"
+    },
+    "S28": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "391e6a258898aeec729514f8b372058bc452387f977e542d2b0e56ea86aa0e66"
+    },
+    "S29": {
+      "n": 60,
+      "class_counts": [
+        30,
+        30
+      ],
+      "sha256": "680167ef8e08aa9f7a61bdad5dfb41fd3406826257657b5f17d9589aa38b9f86"
+    }
+  },
+  "references": {
+    "eeg_svm": "EEG bandpower + RBF-SVM",
+    "eeg_tangent": "EEG tangent space + Logistic Regression",
+    "eegnet": "EEGNet",
+    "shallow": "ShallowConvNet",
+    "deep": "DeepConvNet",
+    "eeg_conformer": "EEG Conformer",
+    "eegnex": "EEGNeX"
+  },
+  "provenance": {
+    "splits.json": "8aadf27a96d1e9031e0b3efd8e53fc308fcf6710da3f40f78463dbc581fcb23a",
+    "verification.json": "67199473c5a36593b33081637139c3b5de22e503d08d4db5b44277280b6d6ec8",
+    "config.json": "08dcbd3386078d46b40ea16cd52300fd972f329779b2f9b50af0c180138d2381",
+    "run.py": "afaf34ab6c3042215057db3ed81951160ba309e40b5353b2ed62fdcb94ddd7f5"
+  }
+}

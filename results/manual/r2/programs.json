@@ -1,0 +1,818 @@
+[
+  {
+    "id": 0,
+    "atoms": [
+      "m_switch",
+      "l_switch",
+      "r_switch",
+      "b_switch"
+    ],
+    "solver": "group",
+    "source": 1355,
+    "parameters": 260,
+    "other": 0,
+    "bytes": 1615,
+    "sha256": "b2d0c1de01374b5f0788b356f1e57e8796d9c4acadbd8a3c77ad84313b872a5f",
+    "accuracy": 0.4777777777777778,
+    "ba": 0.47777777777777775,
+    "f1": 0.4775197628458498,
+    "auc": 0.4540740740740741,
+    "by_subject": [
+      32,
+      27,
+      27
+    ]
+  },
+  {
+    "id": 1,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "m_switch",
+      "l_switch",
+      "r_switch",
+      "b_switch"
+    ],
+    "solver": "group",
+    "source": 1754,
+    "parameters": 932,
+    "other": 0,
+    "bytes": 2686,
+    "sha256": "417641eb72ce822686bc240c3225e22775357b9309c3ca912cbe288690b0d624",
+    "accuracy": 0.7611111111111111,
+    "ba": 0.7611111111111111,
+    "f1": 0.760926640926641,
+    "auc": 0.8474074074074074,
+    "by_subject": [
+      46,
+      35,
+      56
+    ]
+  },
+  {
+    "id": 2,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "b_switch"
+    ],
+    "solver": "group",
+    "source": 1601,
+    "parameters": 740,
+    "other": 0,
+    "bytes": 2341,
+    "sha256": "bfb9c2946ea2915c1051651151140e9ace7faab1e9cf8b1dd4b096da7cf528b0",
+    "accuracy": 0.8055555555555556,
+    "ba": 0.8055555555555556,
+    "f1": 0.8054054054054054,
+    "auc": 0.8832098765432099,
+    "by_subject": [
+      47,
+      40,
+      58
+    ]
+  },
+  {
+    "id": 3,
+    "atoms": [
+      "m_signed",
+      "l_signed",
+      "r_signed",
+      "b_signed"
+    ],
+    "solver": "group",
+    "source": 1299,
+    "parameters": 260,
+    "other": 0,
+    "bytes": 1559,
+    "sha256": "d8f0eb7edb74dd249d090679855b22d63d16636620efc37763f565deb54b4e37",
+    "accuracy": 0.8277777777777777,
+    "ba": 0.8277777777777777,
+    "f1": 0.8273461431356168,
+    "auc": 0.8785185185185185,
+    "by_subject": [
+      52,
+      39,
+      58
+    ]
+  },
+  {
+    "id": 4,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "m_signed",
+      "l_signed",
+      "r_signed",
+      "b_signed"
+    ],
+    "solver": "group",
+    "source": 1698,
+    "parameters": 932,
+    "other": 0,
+    "bytes": 2630,
+    "sha256": "6eb2d79e8ac0c851229669b04b9782787365144da6b0ad3629ec0ba12e01f145",
+    "accuracy": 0.8055555555555556,
+    "ba": 0.8055555555555556,
+    "f1": 0.8054054054054054,
+    "auc": 0.8972839506172839,
+    "by_subject": [
+      49,
+      41,
+      55
+    ]
+  },
+  {
+    "id": 5,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "b_signed"
+    ],
+    "solver": "group",
+    "source": 1587,
+    "parameters": 740,
+    "other": 0,
+    "bytes": 2327,
+    "sha256": "7424084b616f4e5c269054887293cbdc86f77904691de388f68d3670dec6d379",
+    "accuracy": 0.8277777777777777,
+    "ba": 0.8277777777777777,
+    "f1": 0.8277724621130282,
+    "auc": 0.9008641975308642,
+    "by_subject": [
+      52,
+      40,
+      57
+    ]
+  },
+  {
+    "id": 6,
+    "atoms": [
+      "m_streak",
+      "l_streak",
+      "r_streak",
+      "b_streak"
+    ],
+    "solver": "group",
+    "source": 1363,
+    "parameters": 260,
+    "other": 0,
+    "bytes": 1623,
+    "sha256": "c150c4c1e72fe2943cb3f4805e5a207cce9d2593e0937ae927fa4d5e6dce0b8d",
+    "accuracy": 0.7777777777777778,
+    "ba": 0.7777777777777777,
+    "f1": 0.7773379515091539,
+    "auc": 0.8714814814814815,
+    "by_subject": [
+      48,
+      35,
+      57
+    ]
+  },
+  {
+    "id": 7,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "m_streak",
+      "l_streak",
+      "r_streak",
+      "b_streak"
+    ],
+    "solver": "group",
+    "source": 1762,
+    "parameters": 932,
+    "other": 0,
+    "bytes": 2694,
+    "sha256": "046e928a6ac4ac02c7050211c44c67b9fa25434609f03df68b1a1ecbd89e619b",
+    "accuracy": 0.7888888888888889,
+    "ba": 0.7888888888888889,
+    "f1": 0.7886540600667409,
+    "auc": 0.8887654320987655,
+    "by_subject": [
+      48,
+      37,
+      57
+    ]
+  },
+  {
+    "id": 8,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "b_streak"
+    ],
+    "solver": "group",
+    "source": 1603,
+    "parameters": 740,
+    "other": 0,
+    "bytes": 2343,
+    "sha256": "f6bc590e1ab535a115d2119a18d8fd01a0ca31bd665deb2cab1b77ecca3c2a21",
+    "accuracy": 0.8,
+    "ba": 0.8,
+    "f1": 0.7999753055932831,
+    "auc": 0.8934567901234568,
+    "by_subject": [
+      50,
+      39,
+      55
+    ]
+  },
+  {
+    "id": 9,
+    "atoms": [
+      "m_agreement",
+      "l_agreement",
+      "r_agreement",
+      "b_agreement"
+    ],
+    "solver": "group",
+    "source": 1563,
+    "parameters": 36,
+    "other": 0,
+    "bytes": 1599,
+    "sha256": "0a545a2476b434fa31d0264b76eb1829ff0807be946e066da422f5c10ece9ace",
+    "accuracy": 0.7222222222222222,
+    "ba": 0.7222222222222222,
+    "f1": 0.7163031143613667,
+    "auc": 0.8350617283950618,
+    "by_subject": [
+      45,
+      32,
+      53
+    ]
+  },
+  {
+    "id": 10,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "m_agreement",
+      "l_agreement",
+      "r_agreement",
+      "b_agreement"
+    ],
+    "solver": "group",
+    "source": 2162,
+    "parameters": 708,
+    "other": 0,
+    "bytes": 2870,
+    "sha256": "0c086ffb85a7b20c686758e2ab2102e39993949103a49937a9f4f811f5264cbf",
+    "accuracy": 0.8166666666666667,
+    "ba": 0.8166666666666667,
+    "f1": 0.8166157265907197,
+    "auc": 0.8996296296296297,
+    "by_subject": [
+      50,
+      39,
+      58
+    ]
+  },
+  {
+    "id": 11,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "b_agreement"
+    ],
+    "solver": "group",
+    "source": 1466,
+    "parameters": 684,
+    "other": 0,
+    "bytes": 2150,
+    "sha256": "cba00bb5d5814c5c9b4e95edb1155e50d1ac9f6260f9dd06b6f1d9f0157aa727",
+    "accuracy": 0.8166666666666667,
+    "ba": 0.8166666666666667,
+    "f1": 0.8166610080558042,
+    "auc": 0.8964197530864197,
+    "by_subject": [
+      50,
+      39,
+      58
+    ]
+  },
+  {
+    "id": 12,
+    "atoms": [
+      "m_tail",
+      "l_tail",
+      "r_tail",
+      "b_tail"
+    ],
+    "solver": "group",
+    "source": 1299,
+    "parameters": 260,
+    "other": 0,
+    "bytes": 1559,
+    "sha256": "658ff4d52b94b331ba9409998d18f2c48ba053fb6e19b7635d88ae19306279cb",
+    "accuracy": 0.7722222222222223,
+    "ba": 0.7722222222222223,
+    "f1": 0.7722151918269082,
+    "auc": 0.8082716049382717,
+    "by_subject": [
+      49,
+      34,
+      56
+    ]
+  },
+  {
+    "id": 13,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "m_tail",
+      "l_tail",
+      "r_tail",
+      "b_tail"
+    ],
+    "solver": "group",
+    "source": 1698,
+    "parameters": 932,
+    "other": 0,
+    "bytes": 2630,
+    "sha256": "1918fbcae4274edc1f9fb311bf52576393777538534f5470c23865df2527d1f3",
+    "accuracy": 0.8055555555555556,
+    "ba": 0.8055555555555556,
+    "f1": 0.8055495539985802,
+    "auc": 0.8958024691358024,
+    "by_subject": [
+      47,
+      41,
+      57
+    ]
+  },
+  {
+    "id": 14,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "b_tail"
+    ],
+    "solver": "group",
+    "source": 1587,
+    "parameters": 740,
+    "other": 0,
+    "bytes": 2327,
+    "sha256": "e114a24ce293e0e6760d9e10eae397e4a55622fa4b1699c0d2f646ccd3ae9044",
+    "accuracy": 0.8111111111111111,
+    "ba": 0.8111111111111111,
+    "f1": 0.8110177865612648,
+    "auc": 0.894074074074074,
+    "by_subject": [
+      50,
+      39,
+      57
+    ]
+  },
+  {
+    "id": 15,
+    "atoms": [
+      "m_recovery",
+      "l_recovery",
+      "r_recovery",
+      "b_recovery"
+    ],
+    "solver": "group",
+    "source": 1379,
+    "parameters": 324,
+    "other": 0,
+    "bytes": 1703,
+    "sha256": "9c6af1d8c6c904ac93447ddb71a49454da4e3e3dc2d9347b778d259477aea613",
+    "accuracy": 0.6388888888888888,
+    "ba": 0.6388888888888888,
+    "f1": 0.63878855237566,
+    "auc": 0.6924691358024692,
+    "by_subject": [
+      36,
+      37,
+      42
+    ]
+  },
+  {
+    "id": 16,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "m_recovery",
+      "l_recovery",
+      "r_recovery",
+      "b_recovery"
+    ],
+    "solver": "group",
+    "source": 2034,
+    "parameters": 996,
+    "other": 0,
+    "bytes": 3030,
+    "sha256": "84e321f4f26acffd683397eda5dd3262b97add783f815879bb69f1b407a56e50",
+    "accuracy": 0.8055555555555556,
+    "ba": 0.8055555555555556,
+    "f1": 0.8055495539985802,
+    "auc": 0.8981481481481481,
+    "by_subject": [
+      47,
+      40,
+      58
+    ]
+  },
+  {
+    "id": 17,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "b_recovery"
+    ],
+    "solver": "group",
+    "source": 1476,
+    "parameters": 756,
+    "other": 0,
+    "bytes": 2232,
+    "sha256": "54a9f2b7575d36d6259eeaa23f6c11a34d3d71bb80c18635514dbadb30450783",
+    "accuracy": 0.8555555555555555,
+    "ba": 0.8555555555555556,
+    "f1": 0.85553772070626,
+    "auc": 0.9106172839506173,
+    "by_subject": [
+      51,
+      45,
+      58
+    ]
+  },
+  {
+    "id": 18,
+    "atoms": [
+      "m_within",
+      "l_within",
+      "r_within",
+      "b_within"
+    ],
+    "solver": "group",
+    "source": 1467,
+    "parameters": 260,
+    "other": 0,
+    "bytes": 1727,
+    "sha256": "23000eaf46bd400e6b5a63720dee7e9a964eaec1ae5a00a1ad3b59f09ff41c25",
+    "accuracy": 0.7611111111111111,
+    "ba": 0.7611111111111111,
+    "f1": 0.758961103671639,
+    "auc": 0.8577777777777778,
+    "by_subject": [
+      42,
+      37,
+      58
+    ]
+  },
+  {
+    "id": 19,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "m_within",
+      "l_within",
+      "r_within",
+      "b_within"
+    ],
+    "solver": "group",
+    "source": 1866,
+    "parameters": 932,
+    "other": 0,
+    "bytes": 2798,
+    "sha256": "2c51aa558c06f1e774fb9b444730029c683a9e2d81cd47e85029bdef4ac7ee23",
+    "accuracy": 0.8,
+    "ba": 0.8,
+    "f1": 0.7999753055932831,
+    "auc": 0.8838271604938271,
+    "by_subject": [
+      48,
+      38,
+      58
+    ]
+  },
+  {
+    "id": 20,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "b_within"
+    ],
+    "solver": "group",
+    "source": 1629,
+    "parameters": 740,
+    "other": 0,
+    "bytes": 2369,
+    "sha256": "f9667d420f0c6c56e5b8860bcb2f4dbbb9ee7b41f71cdbaa1ec4b8889cde4fa3",
+    "accuracy": 0.8,
+    "ba": 0.8,
+    "f1": 0.7997775305895439,
+    "auc": 0.8867901234567901,
+    "by_subject": [
+      50,
+      39,
+      55
+    ]
+  },
+  {
+    "id": 21,
+    "atoms": [
+      "m_covote",
+      "l_covote",
+      "r_covote",
+      "b_covote"
+    ],
+    "solver": "group",
+    "source": 2179,
+    "parameters": 132,
+    "other": 0,
+    "bytes": 2311,
+    "sha256": "ac08e2771838a4fc200e8a153e842d00aa2ae1229bb0500030fe7d792e2c61a8",
+    "accuracy": 0.7888888888888889,
+    "ba": 0.788888888888889,
+    "f1": 0.7888628225706877,
+    "auc": 0.8722222222222222,
+    "by_subject": [
+      53,
+      32,
+      57
+    ]
+  },
+  {
+    "id": 22,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "m_covote",
+      "l_covote",
+      "r_covote",
+      "b_covote"
+    ],
+    "solver": "group",
+    "source": 2391,
+    "parameters": 804,
+    "other": 0,
+    "bytes": 3195,
+    "sha256": "b020b9078c437869f961c07fe1d821174777062dabb131911458a4d84500a0f2",
+    "accuracy": 0.8222222222222222,
+    "ba": 0.8222222222222222,
+    "f1": 0.821870361207323,
+    "auc": 0.8991358024691358,
+    "by_subject": [
+      49,
+      40,
+      59
+    ]
+  },
+  {
+    "id": 23,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "b_covote"
+    ],
+    "solver": "group",
+    "source": 1620,
+    "parameters": 708,
+    "other": 0,
+    "bytes": 2328,
+    "sha256": "35af3946414a40684f321c01dc7e3a39c106a7295cf421d1844c5fddaf862d72",
+    "accuracy": 0.8166666666666667,
+    "ba": 0.8166666666666667,
+    "f1": 0.8166610080558042,
+    "auc": 0.9014814814814814,
+    "by_subject": [
+      50,
+      41,
+      56
+    ]
+  },
+  {
+    "id": 24,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "m_dynamics"
+    ],
+    "solver": "group",
+    "source": 1477,
+    "parameters": 996,
+    "other": 0,
+    "bytes": 2473,
+    "sha256": "2df253787aa698193294ec91f1aa7c50fc9bf0bc38e32693d060f8a6e3f0ac06",
+    "accuracy": 0.7722222222222223,
+    "ba": 0.7722222222222221,
+    "f1": 0.7721589330369547,
+    "auc": 0.8772839506172839,
+    "by_subject": [
+      47,
+      35,
+      57
+    ]
+  },
+  {
+    "id": 25,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "l_dynamics"
+    ],
+    "solver": "group",
+    "source": 1477,
+    "parameters": 996,
+    "other": 0,
+    "bytes": 2473,
+    "sha256": "9a62454b1cfa59da10b4afdbb42d7775ca63c3d49e4b4b2c325349cd1f044b3b",
+    "accuracy": 0.7944444444444444,
+    "ba": 0.7944444444444445,
+    "f1": 0.7943873298138372,
+    "auc": 0.88,
+    "by_subject": [
+      47,
+      39,
+      57
+    ]
+  },
+  {
+    "id": 26,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "r_dynamics"
+    ],
+    "solver": "group",
+    "source": 1477,
+    "parameters": 996,
+    "other": 0,
+    "bytes": 2473,
+    "sha256": "54c29fa509f1ffea8b91c77a2a66814a505111ca9801149621d130c83c256746",
+    "accuracy": 0.7833333333333333,
+    "ba": 0.7833333333333333,
+    "f1": 0.7833266458841321,
+    "auc": 0.8792592592592593,
+    "by_subject": [
+      45,
+      38,
+      58
+    ]
+  },
+  {
+    "id": 27,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "b_dynamics"
+    ],
+    "solver": "group",
+    "source": 1606,
+    "parameters": 996,
+    "other": 0,
+    "bytes": 2602,
+    "sha256": "b82bd51209f75fe4cebb29b4608e2048d2abc2d8b55470b28e9639ebd7db2a60",
+    "accuracy": 0.7833333333333333,
+    "ba": 0.7833333333333333,
+    "f1": 0.7833266458841321,
+    "auc": 0.8683950617283951,
+    "by_subject": [
+      48,
+      39,
+      54
+    ]
+  },
+  {
+    "id": 28,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "b_phase"
+    ],
+    "solver": "group",
+    "source": 1513,
+    "parameters": 1060,
+    "other": 0,
+    "bytes": 2573,
+    "sha256": "4b0bf20be0d7498bf7531564ea3c68748f1dca459ba42a22303c0928d66c90ce",
+    "accuracy": 0.8055555555555556,
+    "ba": 0.8055555555555556,
+    "f1": 0.8052610429353034,
+    "auc": 0.904074074074074,
+    "by_subject": [
+      46,
+      41,
+      58
+    ]
+  },
+  {
+    "id": 29,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "m_slope"
+    ],
+    "solver": "group",
+    "source": 1466,
+    "parameters": 724,
+    "other": 0,
+    "bytes": 2190,
+    "sha256": "aaad1cd13f2e232db1a6902987f66d3e9762b27cf3308cd366c3ab1b7bec35e0",
+    "accuracy": 0.8166666666666667,
+    "ba": 0.8166666666666667,
+    "f1": 0.8166610080558042,
+    "auc": 0.8970370370370371,
+    "by_subject": [
+      50,
+      39,
+      58
+    ]
+  },
+  {
+    "id": 30,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "r_slope"
+    ],
+    "solver": "group",
+    "source": 1466,
+    "parameters": 724,
+    "other": 0,
+    "bytes": 2190,
+    "sha256": "976d418e8a89834ac467973778cd4d7e4c5e139aa17c753b6ac4740d1ef1759c",
+    "accuracy": 0.8,
+    "ba": 0.8,
+    "f1": 0.7999753055932831,
+    "auc": 0.8980246913580247,
+    "by_subject": [
+      47,
+      40,
+      57
+    ]
+  },
+  {
+    "id": 31,
+    "atoms": [
+      "m_burst",
+      "l_burst",
+      "r_burst",
+      "b_vote",
+      "a_slope"
+    ],
+    "solver": "group",
+    "source": 1659,
+    "parameters": 844,
+    "other": 0,
+    "bytes": 2503,
+    "sha256": "2096a3334b1a0bacc02b8d139fc316fc81e68e8511431a809fc7a3891c5f5db0",
+    "accuracy": 0.8,
+    "ba": 0.8,
+    "f1": 0.7999753055932831,
+    "auc": 0.8830864197530864,
+    "by_subject": [
+      49,
+      38,
+      57
+    ]
+  }
+]

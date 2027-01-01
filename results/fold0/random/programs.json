@@ -1,0 +1,2666 @@
+[
+  {
+    "id": 0,
+    "atoms": [
+      "m_level"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 396,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 464,
+    "sha256": "764b2c61e93c7512eb6bea80111cce860d409ecc88392820ac6d2c2436862861",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555555,
+    "f1": 0.7014925373134329,
+    "auc": 0.7823456790123456,
+    "seconds": 0.0005246999999144464
+  },
+  {
+    "id": 1,
+    "atoms": [
+      "m_erd"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 413,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 481,
+    "sha256": "249c0fc2b9092590230cf07401ade258a059365d8cd84222ad0a366f4102d11b",
+    "accuracy": 0.5444444444444444,
+    "ba": 0.5444444444444445,
+    "f1": 0.5443881960735893,
+    "auc": 0.5623456790123457,
+    "seconds": 0.0003488000002107583
+  },
+  {
+    "id": 2,
+    "atoms": [
+      "m_burst"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 418,
+    "parameters": 196,
+    "other": 0,
+    "bytes": 614,
+    "sha256": "2ca1f9910c198624fcb8f0d8f42e227d6e0deff812bbd9b3c7143cb8d8a1f4e7",
+    "accuracy": 0.7444444444444445,
+    "ba": 0.7444444444444445,
+    "f1": 0.74125,
+    "auc": 0.7944444444444444,
+    "seconds": 0.0005481999996845843
+  },
+  {
+    "id": 3,
+    "atoms": [
+      "m_dynamics"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 423,
+    "parameters": 324,
+    "other": 0,
+    "bytes": 747,
+    "sha256": "7e4fca9bdf981e17dcacbaddcf68dea5a0459bb579c706c78fec7f90ecfbcdac",
+    "accuracy": 0.7388888888888889,
+    "ba": 0.7388888888888889,
+    "f1": 0.735285834976063,
+    "auc": 0.7750617283950617,
+    "seconds": 0.0010141000002477085
+  },
+  {
+    "id": 4,
+    "atoms": [
+      "m_rebound"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 414,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 482,
+    "sha256": "2984a2b01fd84728ac8cf31c6cb4e90f64b00c1696b3d8aa4346aacba64be2ca",
+    "accuracy": 0.6277777777777778,
+    "ba": 0.6277777777777778,
+    "f1": 0.6272139964761523,
+    "auc": 0.7104938271604938,
+    "seconds": 0.00030609999976149993
+  },
+  {
+    "id": 5,
+    "atoms": [
+      "m_slope"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 412,
+    "parameters": 52,
+    "other": 0,
+    "bytes": 464,
+    "sha256": "b27f86ec9a244620bd20a2bc72f42aaac739d7f2dfc18f14139d417d327508b9",
+    "accuracy": 0.7222222222222222,
+    "ba": 0.7222222222222222,
+    "f1": 0.7221879244351155,
+    "auc": 0.8137037037037037,
+    "seconds": 0.00027240000054007396
+  },
+  {
+    "id": 6,
+    "atoms": [
+      "l_level"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 425,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 493,
+    "sha256": "3706c5868482e21c7084814a1d16d04e384e83ae8d4dbc0c1477de12032d34bb",
+    "accuracy": 0.7277777777777777,
+    "ba": 0.7277777777777777,
+    "f1": 0.7232593894135735,
+    "auc": 0.7720987654320988,
+    "seconds": 0.00027489999956742395
+  },
+  {
+    "id": 7,
+    "atoms": [
+      "l_erd"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 442,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 510,
+    "sha256": "991b1742175df3816cb879b414bf8d174dda33815f3df7892f3c9802c7e1d832",
+    "accuracy": 0.4,
+    "ba": 0.4,
+    "f1": 0.3993325917686318,
+    "auc": 0.4165432098765432,
+    "seconds": 0.0002935999991677818
+  },
+  {
+    "id": 8,
+    "atoms": [
+      "l_burst"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 447,
+    "parameters": 196,
+    "other": 0,
+    "bytes": 643,
+    "sha256": "32fcbef53bebae26c4707e3031e13f9c0e1db86bfe02e843cdc0205675397744",
+    "accuracy": 0.7166666666666667,
+    "ba": 0.7166666666666667,
+    "f1": 0.7127569698676429,
+    "auc": 0.7587654320987655,
+    "seconds": 0.000508300000547024
+  },
+  {
+    "id": 9,
+    "atoms": [
+      "l_dynamics"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 452,
+    "parameters": 324,
+    "other": 0,
+    "bytes": 776,
+    "sha256": "1e46a72abe7e9ceace8c61a2042be4b7d8c1b8c1629bfbd015c4d65f30549870",
+    "accuracy": 0.7111111111111111,
+    "ba": 0.7111111111111111,
+    "f1": 0.7067301666875548,
+    "auc": 0.7369135802469136,
+    "seconds": 0.0009700000000520959
+  },
+  {
+    "id": 10,
+    "atoms": [
+      "l_rebound"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 443,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 511,
+    "sha256": "c4e804b30c66de66700632e2ea954a92a47a7d8670f9c5692a6ce50d57bb14cc",
+    "accuracy": 0.6111111111111112,
+    "ba": 0.6111111111111112,
+    "f1": 0.609375,
+    "auc": 0.6523456790123456,
+    "seconds": 0.0002777999998215819
+  },
+  {
+    "id": 11,
+    "atoms": [
+      "l_slope"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 441,
+    "parameters": 52,
+    "other": 0,
+    "bytes": 493,
+    "sha256": "dcba2f8faa9141f1cdcfc60078e80d97f76a8880744398549148d58121867231",
+    "accuracy": 0.6833333333333333,
+    "ba": 0.6833333333333333,
+    "f1": 0.6622222222222223,
+    "auc": 0.7749382716049382,
+    "seconds": 0.00025430000005144393
+  },
+  {
+    "id": 12,
+    "atoms": [
+      "b_level"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 429,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 497,
+    "sha256": "9f832309b582bdab0bc3d16de560426373ca3f6354c2097a151cdc61bf8c6786",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555555,
+    "f1": 0.7048175995544417,
+    "auc": 0.748641975308642,
+    "seconds": 0.0002874000001611421
+  },
+  {
+    "id": 13,
+    "atoms": [
+      "b_erd"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 446,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 514,
+    "sha256": "abb2564e2bc65a91fe44628570a7e7c7579f6fcf6474a8293830359265c46c73",
+    "accuracy": 0.4888888888888889,
+    "ba": 0.4888888888888889,
+    "f1": 0.48787728847105394,
+    "auc": 0.49271604938271607,
+    "seconds": 0.00026530000013735844
+  },
+  {
+    "id": 14,
+    "atoms": [
+      "b_burst"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 451,
+    "parameters": 196,
+    "other": 0,
+    "bytes": 647,
+    "sha256": "da37050de6043685bd94f0288fa5d8480d897d86827140e19fb1164b95057984",
+    "accuracy": 0.6944444444444444,
+    "ba": 0.6944444444444444,
+    "f1": 0.6916944349288405,
+    "auc": 0.7261728395061728,
+    "seconds": 0.0004773999999088119
+  },
+  {
+    "id": 15,
+    "atoms": [
+      "b_dynamics"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 456,
+    "parameters": 324,
+    "other": 0,
+    "bytes": 780,
+    "sha256": "7c43173e46052388df10d39c6ccad4e2a58b6d62c66c9f9702a853ad88c5e525",
+    "accuracy": 0.6611111111111111,
+    "ba": 0.6611111111111111,
+    "f1": 0.6580611005574414,
+    "auc": 0.7130864197530864,
+    "seconds": 0.0010000000002037268
+  },
+  {
+    "id": 16,
+    "atoms": [
+      "b_rebound"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 447,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 515,
+    "sha256": "7d04a96bfba6b1369c7b1e4987fb31fa3b7d934c45b31c33031706264a8523df",
+    "accuracy": 0.6,
+    "ba": 0.6000000000000001,
+    "f1": 0.599208312716477,
+    "auc": 0.6276543209876543,
+    "seconds": 0.0003034999999727006
+  },
+  {
+    "id": 17,
+    "atoms": [
+      "b_slope"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 445,
+    "parameters": 52,
+    "other": 0,
+    "bytes": 497,
+    "sha256": "19c88e941c198c3dace5e7e3b023d5be8d586f139c428213385fb96d1221405d",
+    "accuracy": 0.6777777777777778,
+    "ba": 0.6777777777777778,
+    "f1": 0.6552635054814424,
+    "auc": 0.7038271604938272,
+    "seconds": 0.00026510000043344917
+  },
+  {
+    "id": 18,
+    "atoms": [
+      "g_level"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 423,
+    "parameters": 20,
+    "other": 0,
+    "bytes": 443,
+    "sha256": "63e7fb58c24cdf81c2d0f3e0f7ee80a421c59c42d9b4f23c4f992850ddc67813",
+    "accuracy": 0.7222222222222222,
+    "ba": 0.7222222222222222,
+    "f1": 0.7180097756611103,
+    "auc": 0.7611111111111111,
+    "seconds": 0.00022110000008979114
+  },
+  {
+    "id": 19,
+    "atoms": [
+      "g_erd"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 440,
+    "parameters": 20,
+    "other": 0,
+    "bytes": 460,
+    "sha256": "1574c366b59d0245fc4842852af875eb8cf7edb36697f80831baf2873653470a",
+    "accuracy": 0.49444444444444446,
+    "ba": 0.49444444444444446,
+    "f1": 0.49254933548127267,
+    "auc": 0.49987654320987657,
+    "seconds": 0.00020699999913631473
+  },
+  {
+    "id": 20,
+    "atoms": [
+      "g_burst"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 445,
+    "parameters": 52,
+    "other": 0,
+    "bytes": 497,
+    "sha256": "d2543ec9e69aab0b3d0658406f179d7e4be24b83afd6489208990b610b35e8ba",
+    "accuracy": 0.7111111111111111,
+    "ba": 0.7111111111111111,
+    "f1": 0.7081930415263749,
+    "auc": 0.7618518518518519,
+    "seconds": 0.00024140000004990725
+  },
+  {
+    "id": 21,
+    "atoms": [
+      "g_dynamics"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 450,
+    "parameters": 84,
+    "other": 0,
+    "bytes": 534,
+    "sha256": "831b66b95b54a8765b17ae46d81437bd756cb117f778157f2cf334414351e36b",
+    "accuracy": 0.6833333333333333,
+    "ba": 0.6833333333333333,
+    "f1": 0.6748946417820589,
+    "auc": 0.7269135802469135,
+    "seconds": 0.00032530000044062035
+  },
+  {
+    "id": 22,
+    "atoms": [
+      "g_rebound"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 441,
+    "parameters": 20,
+    "other": 0,
+    "bytes": 461,
+    "sha256": "ae7a39513b25df87ecd1cce569ba3aca0acb0f827a9399851380da5aa5bbbabb",
+    "accuracy": 0.7,
+    "ba": 0.7,
+    "f1": 0.6998517786561265,
+    "auc": 0.715679012345679,
+    "seconds": 0.00020339999991847435
+  },
+  {
+    "id": 23,
+    "atoms": [
+      "g_slope"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 439,
+    "parameters": 16,
+    "other": 0,
+    "bytes": 455,
+    "sha256": "b1cb6e1222d0dabdf860f23f9b54812ebece0d3957d2f624b8de52d43a922029",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555556,
+    "f1": 0.7044518107748071,
+    "auc": 0.7429629629629629,
+    "seconds": 0.00021709999964514282
+  },
+  {
+    "id": 24,
+    "atoms": [
+      "a_level"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 447,
+    "parameters": 228,
+    "other": 0,
+    "bytes": 675,
+    "sha256": "c665d13ad9f01498514126705a4d4958efceaebac1d41610e6f5d6d1afd2c348",
+    "accuracy": 0.7222222222222222,
+    "ba": 0.7222222222222222,
+    "f1": 0.7163031143613667,
+    "auc": 0.7576543209876543,
+    "seconds": 0.0006135000003268942
+  },
+  {
+    "id": 25,
+    "atoms": [
+      "a_erd"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 464,
+    "parameters": 228,
+    "other": 0,
+    "bytes": 692,
+    "sha256": "67ba58ff20799c5c0577b0d118845f5fdc26249eb33e712271eaf2aafc0140fb",
+    "accuracy": 0.5444444444444444,
+    "ba": 0.5444444444444445,
+    "f1": 0.5442193675889329,
+    "auc": 0.5465432098765433,
+    "seconds": 0.0005266999996820232
+  },
+  {
+    "id": 26,
+    "atoms": [
+      "a_burst"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 469,
+    "parameters": 676,
+    "other": 0,
+    "bytes": 1145,
+    "sha256": "bd962ed4151e03c238ba4854888458923025b1e6415763a87aef3dc50a7db841",
+    "accuracy": 0.6944444444444444,
+    "ba": 0.6944444444444444,
+    "f1": 0.6863018473335657,
+    "auc": 0.7635802469135803,
+    "seconds": 0.00358200000027864
+  },
+  {
+    "id": 27,
+    "atoms": [
+      "a_dynamics"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 474,
+    "parameters": 1124,
+    "other": 0,
+    "bytes": 1598,
+    "sha256": "eebd824236852b0306ba180687f62b5f81d55fd302ce30089a4ab8026da4811e",
+    "accuracy": 0.7333333333333333,
+    "ba": 0.7333333333333334,
+    "f1": 0.7276509897869121,
+    "auc": 0.7695061728395062,
+    "seconds": 0.006919999999809079
+  },
+  {
+    "id": 28,
+    "atoms": [
+      "a_rebound"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 465,
+    "parameters": 228,
+    "other": 0,
+    "bytes": 693,
+    "sha256": "7275878f205599057b38d88d92e4d9e15383f56445cb5929aa4c89bb33e3b474",
+    "accuracy": 0.5666666666666667,
+    "ba": 0.5666666666666667,
+    "f1": 0.5666666666666667,
+    "auc": 0.6090123456790123,
+    "seconds": 0.0005895999993299483
+  },
+  {
+    "id": 29,
+    "atoms": [
+      "a_slope"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 463,
+    "parameters": 172,
+    "other": 0,
+    "bytes": 635,
+    "sha256": "67db4fec9f2dd4d29933b7a8dceae42332d18ebae237702bb20397256fed32a3",
+    "accuracy": 0.7111111111111111,
+    "ba": 0.711111111111111,
+    "f1": 0.71107544141252,
+    "auc": 0.7995061728395062,
+    "seconds": 0.00045880000016040867
+  },
+  {
+    "id": 30,
+    "atoms": [
+      "r_level"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 539,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 607,
+    "sha256": "8c3d1d5dfde00edd71f9b2a870e627694b6358732632db5bee4d3b6d1bbde4e1",
+    "accuracy": 0.7277777777777777,
+    "ba": 0.7277777777777779,
+    "f1": 0.7270955165692008,
+    "auc": 0.801358024691358,
+    "seconds": 0.00030559999959223205
+  },
+  {
+    "id": 31,
+    "atoms": [
+      "r_erd"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 556,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 624,
+    "sha256": "204b6a91a20a08f2c09ad42dc9c28b825d16f9f48e39f3f57f19eb094aa420d8",
+    "accuracy": 0.5,
+    "ba": 0.5,
+    "f1": 0.4999382639832078,
+    "auc": 0.5298765432098765,
+    "seconds": 0.0002855000002455199
+  },
+  {
+    "id": 32,
+    "atoms": [
+      "r_burst"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 561,
+    "parameters": 196,
+    "other": 0,
+    "bytes": 757,
+    "sha256": "9c5e83488e9f48e0299147f637322339106e65fa9a83fca5574991a30c7bda29",
+    "accuracy": 0.7555555555555555,
+    "ba": 0.7555555555555555,
+    "f1": 0.7547987616099071,
+    "auc": 0.8033333333333333,
+    "seconds": 0.00045450000015989644
+  },
+  {
+    "id": 33,
+    "atoms": [
+      "r_dynamics"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 566,
+    "parameters": 324,
+    "other": 0,
+    "bytes": 890,
+    "sha256": "f19b2408f7b3fa4f9a914d8dfa6a381664cc898d2531ffebdf610b05cd4ba1bc",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555555,
+    "f1": 0.7034965034965035,
+    "auc": 0.7780246913580247,
+    "seconds": 0.0009714000007079449
+  },
+  {
+    "id": 34,
+    "atoms": [
+      "r_rebound"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 557,
+    "parameters": 68,
+    "other": 0,
+    "bytes": 625,
+    "sha256": "87eda27525139e9ac70b8805e81727afa3b8e1fb2bbea9f663b8fe3c0e8d35a8",
+    "accuracy": 0.6111111111111112,
+    "ba": 0.6111111111111112,
+    "f1": 0.610678531701891,
+    "auc": 0.6697530864197531,
+    "seconds": 0.00030330000026879134
+  },
+  {
+    "id": 35,
+    "atoms": [
+      "r_slope"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 555,
+    "parameters": 52,
+    "other": 0,
+    "bytes": 607,
+    "sha256": "1a535eed253ac5c8bcb87212c5a78655d4ac8322e8a9c7e81678e154d4d5f3c9",
+    "accuracy": 0.6777777777777778,
+    "ba": 0.6777777777777778,
+    "f1": 0.676780185758514,
+    "auc": 0.7802469135802469,
+    "seconds": 0.0002623999998832005
+  },
+  {
+    "id": 36,
+    "atoms": [
+      "m_phase"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 330,
+    "parameters": 388,
+    "other": 0,
+    "bytes": 718,
+    "sha256": "462291ddf763504535b700a5c756493cd485c11d3803b462ea062897b033c3c7",
+    "accuracy": 0.5944444444444444,
+    "ba": 0.5944444444444444,
+    "f1": 0.5934280144806461,
+    "auc": 0.5985185185185186,
+    "seconds": 0.0013846000001649372
+  },
+  {
+    "id": 37,
+    "atoms": [
+      "m_spectrum"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 317,
+    "parameters": 500,
+    "other": 0,
+    "bytes": 817,
+    "sha256": "6a687d32ad7ba4a0deee0c4432769dd60f8871485deb12278546aede28019bc8",
+    "accuracy": 0.5722222222222222,
+    "ba": 0.5722222222222222,
+    "f1": 0.5674022285339742,
+    "auc": 0.6265432098765432,
+    "seconds": 0.0028040999995937455
+  },
+  {
+    "id": 38,
+    "atoms": [
+      "l_phase"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 359,
+    "parameters": 388,
+    "other": 0,
+    "bytes": 747,
+    "sha256": "65a8e717233e10bebcf280a0017a9b0d8ff92cb19f0aa231cf56785a14f039bd",
+    "accuracy": 0.6,
+    "ba": 0.6,
+    "f1": 0.5982142857142857,
+    "auc": 0.6191358024691358,
+    "seconds": 0.001515099999778613
+  },
+  {
+    "id": 39,
+    "atoms": [
+      "l_spectrum"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 346,
+    "parameters": 500,
+    "other": 0,
+    "bytes": 846,
+    "sha256": "037b06d58701a61aebe531b9497d708a377bf5a26b94809de310b2aa5bc371ff",
+    "accuracy": 0.5944444444444444,
+    "ba": 0.5944444444444444,
+    "f1": 0.5916083916083916,
+    "auc": 0.6404938271604939,
+    "seconds": 0.0026330000000598375
+  },
+  {
+    "id": 40,
+    "atoms": [
+      "b_phase"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 363,
+    "parameters": 388,
+    "other": 0,
+    "bytes": 751,
+    "sha256": "ee87275e29ab3fc22e2f41ca0ac8028cc36e9628a1b6a78199316b36f3f403cc",
+    "accuracy": 0.6555555555555556,
+    "ba": 0.6555555555555556,
+    "f1": 0.655385375494071,
+    "auc": 0.6867901234567901,
+    "seconds": 0.0012263999997230712
+  },
+  {
+    "id": 41,
+    "atoms": [
+      "b_spectrum"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 350,
+    "parameters": 500,
+    "other": 0,
+    "bytes": 850,
+    "sha256": "31b92009fd49219141f06f41180f0b4f993b186edbee67473ea1cd2ca8c798cb",
+    "accuracy": 0.6333333333333333,
+    "ba": 0.6333333333333333,
+    "f1": 0.6321981424148607,
+    "auc": 0.6682716049382716,
+    "seconds": 0.0025098999994952464
+  },
+  {
+    "id": 42,
+    "atoms": [
+      "a_phase"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 381,
+    "parameters": 1348,
+    "other": 0,
+    "bytes": 1729,
+    "sha256": "d64ddf584575e92348fc6fc618b2275dfdfe40a2fefa356db8473dc8020d9827",
+    "accuracy": 0.5722222222222222,
+    "ba": 0.5722222222222222,
+    "f1": 0.5722090187968765,
+    "auc": 0.6159259259259259,
+    "seconds": 0.00902330000008078
+  },
+  {
+    "id": 43,
+    "atoms": [
+      "a_spectrum"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 368,
+    "parameters": 1740,
+    "other": 0,
+    "bytes": 2108,
+    "sha256": "3ed0d8c9ff19740531d2d3d3aeb8e8af789e715014f8910c0c1bd5f74cbdbd32",
+    "accuracy": 0.5722222222222222,
+    "ba": 0.5722222222222222,
+    "f1": 0.571150097465887,
+    "auc": 0.6071604938271605,
+    "seconds": 0.013989799999762909
+  },
+  {
+    "id": 44,
+    "atoms": [
+      "erp_pre"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 352,
+    "parameters": 2244,
+    "other": 0,
+    "bytes": 2596,
+    "sha256": "3d5b3aad42d79fff759c058f02887d7de0838696f5427a2154dc6c0e523ba184",
+    "accuracy": 0.6444444444444445,
+    "ba": 0.6444444444444444,
+    "f1": 0.64,
+    "auc": 0.6755555555555556,
+    "seconds": 0.02241020000019489
+  },
+  {
+    "id": 45,
+    "atoms": [
+      "erp_start"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 362,
+    "parameters": 2244,
+    "other": 0,
+    "bytes": 2606,
+    "sha256": "22b05fc39bae0678e5adc65ab08620ba21b681091fc5bb44cf2ab6052153ee06",
+    "accuracy": 0.6166666666666667,
+    "ba": 0.6166666666666667,
+    "f1": 0.6165601555987774,
+    "auc": 0.6709876543209876,
+    "seconds": 0.02171249999992142
+  },
+  {
+    "id": 46,
+    "atoms": [
+      "erp_late"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 359,
+    "parameters": 8964,
+    "other": 0,
+    "bytes": 9323,
+    "sha256": "65d082af73f12c6888abad0b3a9a9cbf00fd17d91ebffd1a7ae77bbaab86b4c0",
+    "accuracy": 0.55,
+    "ba": 0.55,
+    "f1": 0.5496525096525097,
+    "auc": 0.5830864197530864,
+    "seconds": 0.13210410000010597
+  },
+  {
+    "id": 47,
+    "atoms": [
+      "erp_stop"
+    ],
+    "solver": "lda",
+    "parents": [],
+    "source": 360,
+    "parameters": 2244,
+    "other": 0,
+    "bytes": 2604,
+    "sha256": "4a8aad46284a23325ae6d53ce004a10acf20b0dee0acbccf6b5a47a4be52a513",
+    "accuracy": 0.6333333333333333,
+    "ba": 0.6333333333333333,
+    "f1": 0.6333333333333333,
+    "auc": 0.6825925925925926,
+    "seconds": 0.020591499999682128
+  },
+  {
+    "id": 48,
+    "atoms": [
+      "a_erd",
+      "r_level"
+    ],
+    "solver": "lda",
+    "parents": [
+      25,
+      30
+    ],
+    "source": 778,
+    "parameters": 292,
+    "other": 0,
+    "bytes": 1070,
+    "sha256": "779d27a2f18f7e43c50596650d73879473b083797564df1e73056fd21e8598a6",
+    "accuracy": 0.6722222222222223,
+    "ba": 0.6722222222222223,
+    "f1": 0.671400724032303,
+    "auc": 0.7444444444444445,
+    "seconds": 0.0008752000003369176
+  },
+  {
+    "id": 49,
+    "atoms": [
+      "g_erd",
+      "m_rebound"
+    ],
+    "solver": "robust",
+    "parents": [
+      4,
+      19
+    ],
+    "source": 680,
+    "parameters": 84,
+    "other": 0,
+    "bytes": 764,
+    "sha256": "f8deb93ae09b8cc84ce133bf45725e0ce89223bc3af5ed4d0bed9902ae7e0215",
+    "accuracy": 0.6388888888888888,
+    "ba": 0.6388888888888888,
+    "f1": 0.6388777431402204,
+    "auc": 0.6838271604938272,
+    "seconds": 0.0006602000003113062
+  },
+  {
+    "id": 50,
+    "atoms": [
+      "l_burst",
+      "l_slope"
+    ],
+    "solver": "group",
+    "parents": [
+      8,
+      11
+    ],
+    "source": 492,
+    "parameters": 244,
+    "other": 0,
+    "bytes": 736,
+    "sha256": "93ba8d4a34c2cc663ea6377e51f1b9f46a66efea4bd65f2fa41ce29bd7a68fb1",
+    "accuracy": 0.7166666666666667,
+    "ba": 0.7166666666666667,
+    "f1": 0.7151810368899507,
+    "auc": 0.7664197530864197,
+    "seconds": 0.0006705999994665035
+  },
+  {
+    "id": 51,
+    "atoms": [
+      "b_level",
+      "m_slope"
+    ],
+    "solver": "ridge",
+    "parents": [
+      5,
+      12
+    ],
+    "source": 667,
+    "parameters": 116,
+    "other": 0,
+    "bytes": 783,
+    "sha256": "25784ccc35a383ce078c0ab47127e75745c411a51421bbac9d85288fd07fef96",
+    "accuracy": 0.7388888888888889,
+    "ba": 0.7388888888888889,
+    "f1": 0.738816337871631,
+    "auc": 0.7877777777777778,
+    "seconds": 0.0003832000002148561
+  },
+  {
+    "id": 52,
+    "atoms": [
+      "a_burst",
+      "a_level"
+    ],
+    "solver": "diag",
+    "parents": [
+      24,
+      26
+    ],
+    "source": 498,
+    "parameters": 900,
+    "other": 0,
+    "bytes": 1398,
+    "sha256": "b7964730b4b239bc0d47f6b55296791928647eb9540f60df4a2363e7836b482c",
+    "accuracy": 0.6777777777777778,
+    "ba": 0.6777777777777778,
+    "f1": 0.6573004201680672,
+    "auc": 0.7662962962962963,
+    "seconds": 0.005001700000320852
+  },
+  {
+    "id": 53,
+    "atoms": [
+      "erp_late",
+      "r_level"
+    ],
+    "solver": "sparse",
+    "parents": [
+      30,
+      46
+    ],
+    "source": 673,
+    "parameters": 9028,
+    "other": 0,
+    "bytes": 9701,
+    "sha256": "e237f3d78ac8a8a2877ecda95d938a8333cdd10a875c15bdabe62740629f1a52",
+    "accuracy": 0.5722222222222222,
+    "ba": 0.5722222222222222,
+    "f1": 0.5721033620450124,
+    "auc": 0.665679012345679,
+    "seconds": 0.0533674999996947
+  },
+  {
+    "id": 54,
+    "atoms": [
+      "erp_stop",
+      "l_spectrum"
+    ],
+    "solver": "lda",
+    "parents": [
+      39,
+      47
+    ],
+    "source": 580,
+    "parameters": 2740,
+    "other": 0,
+    "bytes": 3320,
+    "sha256": "f2fa43fd26d372ddceed5ab38001e5e0c78f83537740b87a99cbc95e56a17605",
+    "accuracy": 0.6611111111111111,
+    "ba": 0.6611111111111111,
+    "f1": 0.6611006512546683,
+    "auc": 0.7154320987654321,
+    "seconds": 0.029701399999794376
+  },
+  {
+    "id": 55,
+    "atoms": [
+      "b_erd",
+      "l_erd"
+    ],
+    "solver": "robust",
+    "parents": [
+      7,
+      13
+    ],
+    "source": 714,
+    "parameters": 132,
+    "other": 0,
+    "bytes": 846,
+    "sha256": "2ee9d5f26f95fac9f637ad4d247a4cafd14833e174a560b7f4c0235aa6d37497",
+    "accuracy": 0.4444444444444444,
+    "ba": 0.4444444444444444,
+    "f1": 0.44382647385984425,
+    "auc": 0.447037037037037,
+    "seconds": 0.0010165000003325986
+  },
+  {
+    "id": 56,
+    "atoms": [
+      "a_rebound",
+      "erp_stop"
+    ],
+    "solver": "group",
+    "parents": [
+      28,
+      47
+    ],
+    "source": 600,
+    "parameters": 2468,
+    "other": 0,
+    "bytes": 3068,
+    "sha256": "e3600d239b4485f517c58ff4c8b7c91cdbb97142bc79e8261d4bcd17c1c276f1",
+    "accuracy": 0.6611111111111111,
+    "ba": 0.6611111111111111,
+    "f1": 0.6608494208494209,
+    "auc": 0.7149382716049383,
+    "seconds": 0.02581019999979617
+  },
+  {
+    "id": 57,
+    "atoms": [
+      "l_phase",
+      "m_level"
+    ],
+    "solver": "ridge",
+    "parents": [
+      0,
+      38
+    ],
+    "source": 581,
+    "parameters": 452,
+    "other": 0,
+    "bytes": 1033,
+    "sha256": "c8df23bce802c959e986ac5537ae00104e0342b4153e6583dd21bdb8ca72f71f",
+    "accuracy": 0.7166666666666667,
+    "ba": 0.7166666666666667,
+    "f1": 0.7141166578431067,
+    "auc": 0.8161728395061728,
+    "seconds": 0.0023327999997491133
+  },
+  {
+    "id": 58,
+    "atoms": [
+      "erp_pre",
+      "r_dynamics"
+    ],
+    "solver": "diag",
+    "parents": [
+      33,
+      44
+    ],
+    "source": 693,
+    "parameters": 2564,
+    "other": 0,
+    "bytes": 3257,
+    "sha256": "8e52d9f9bd1c0054de7b105b07b4121827ddb44035b850e0faf98cf65d1ba89d",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555555,
+    "f1": 0.7034965034965035,
+    "auc": 0.7646913580246913,
+    "seconds": 0.01222090000010212
+  },
+  {
+    "id": 59,
+    "atoms": [
+      "a_phase",
+      "l_dynamics"
+    ],
+    "solver": "sparse",
+    "parents": [
+      9,
+      42
+    ],
+    "source": 707,
+    "parameters": 1668,
+    "other": 0,
+    "bytes": 2375,
+    "sha256": "c9a241ffe3e06cef740146711c0e9ad6ba20096d44e06d89c8ae7e868f428d86",
+    "accuracy": 0.6944444444444444,
+    "ba": 0.6944444444444444,
+    "f1": 0.6936786410470621,
+    "auc": 0.7624691358024691,
+    "seconds": 0.006710700000439829
+  },
+  {
+    "id": 60,
+    "atoms": [
+      "b_erd",
+      "r_level"
+    ],
+    "solver": "lda",
+    "parents": [
+      13,
+      30
+    ],
+    "source": 811,
+    "parameters": 132,
+    "other": 0,
+    "bytes": 943,
+    "sha256": "e1166bae96b3457f0c3252931f018bd143f564f802192bb9ac49c48de4b3a3b8",
+    "accuracy": 0.6944444444444444,
+    "ba": 0.6944444444444444,
+    "f1": 0.6942084942084943,
+    "auc": 0.7735802469135803,
+    "seconds": 0.0008211000003939262
+  },
+  {
+    "id": 61,
+    "atoms": [
+      "m_rebound",
+      "r_slope"
+    ],
+    "solver": "robust",
+    "parents": [
+      4,
+      35
+    ],
+    "source": 795,
+    "parameters": 116,
+    "other": 0,
+    "bytes": 911,
+    "sha256": "b47bf274b028151d647c16f399c87236b6a3e2ea2bd1f5c31de52e273106f5fe",
+    "accuracy": 0.7388888888888889,
+    "ba": 0.7388888888888889,
+    "f1": 0.7382344750765804,
+    "auc": 0.821358024691358,
+    "seconds": 0.0008691000002727378
+  },
+  {
+    "id": 62,
+    "atoms": [
+      "l_spectrum",
+      "m_phase"
+    ],
+    "solver": "group",
+    "parents": [
+      36,
+      39
+    ],
+    "source": 502,
+    "parameters": 884,
+    "other": 0,
+    "bytes": 1386,
+    "sha256": "d1e1a1efeafecc22f93eaa87831b89a2533dd2d331d2dce0f7bb81ca6d51f5c6",
+    "accuracy": 0.5888888888888889,
+    "ba": 0.5888888888888889,
+    "f1": 0.5826544679784433,
+    "auc": 0.6567901234567901,
+    "seconds": 0.005906100000174774
+  },
+  {
+    "id": 63,
+    "atoms": [
+      "b_dynamics",
+      "l_burst"
+    ],
+    "solver": "ridge",
+    "parents": [
+      8,
+      15
+    ],
+    "source": 729,
+    "parameters": 516,
+    "other": 0,
+    "bytes": 1245,
+    "sha256": "049591c0275b492089304908483c80acfeed1d8bfcc55cf3b199fe11afa4684d",
+    "accuracy": 0.7277777777777777,
+    "ba": 0.7277777777777777,
+    "f1": 0.7275675675675676,
+    "auc": 0.7591358024691358,
+    "seconds": 0.0024299000006067217
+  },
+  {
+    "id": 64,
+    "atoms": [
+      "g_burst",
+      "l_burst"
+    ],
+    "solver": "diag",
+    "parents": [
+      8,
+      20
+    ],
+    "source": 718,
+    "parameters": 244,
+    "other": 0,
+    "bytes": 962,
+    "sha256": "5b274d1843c8142c03ce6f0ff3e7c59aa5b6df40888b0b96d5b4808d483ab5d9",
+    "accuracy": 0.6888888888888889,
+    "ba": 0.6888888888888889,
+    "f1": 0.6822594880847308,
+    "auc": 0.7845679012345679,
+    "seconds": 0.0006866000003356021
+  },
+  {
+    "id": 65,
+    "atoms": [
+      "a_dynamics",
+      "b_rebound"
+    ],
+    "solver": "sparse",
+    "parents": [
+      16,
+      27
+    ],
+    "source": 795,
+    "parameters": 1188,
+    "other": 0,
+    "bytes": 1983,
+    "sha256": "4c0e730cd7f5d320c399e5f85b0dd15dab47f53786d8c1e608812eb53d4c8b96",
+    "accuracy": 0.7166666666666667,
+    "ba": 0.7166666666666667,
+    "f1": 0.7041668009409945,
+    "auc": 0.8104938271604938,
+    "seconds": 0.004380000000310247
+  },
+  {
+    "id": 66,
+    "atoms": [
+      "g_erd",
+      "l_spectrum"
+    ],
+    "solver": "lda",
+    "parents": [
+      19,
+      39
+    ],
+    "source": 612,
+    "parameters": 516,
+    "other": 0,
+    "bytes": 1128,
+    "sha256": "9824386939bfcfeab1c3f38490a5707496014f002d1c71b4c0106e02e001c7ba",
+    "accuracy": 0.5888888888888889,
+    "ba": 0.5888888888888889,
+    "f1": 0.5847362514029181,
+    "auc": 0.6237037037037036,
+    "seconds": 0.0033000000003085006
+  },
+  {
+    "id": 67,
+    "atoms": [
+      "m_slope",
+      "r_dynamics"
+    ],
+    "solver": "robust",
+    "parents": [
+      5,
+      33
+    ],
+    "source": 804,
+    "parameters": 372,
+    "other": 0,
+    "bytes": 1176,
+    "sha256": "87c4ac2dcb8e66760f6306efba2069617ee67fa8d42d054af536bfb2cc438e16",
+    "accuracy": 0.7611111111111111,
+    "ba": 0.7611111111111111,
+    "f1": 0.7607492813205156,
+    "auc": 0.8287654320987654,
+    "seconds": 0.00286710000000312
+  },
+  {
+    "id": 68,
+    "atoms": [
+      "g_burst",
+      "l_spectrum"
+    ],
+    "solver": "group",
+    "parents": [
+      20,
+      39
+    ],
+    "source": 617,
+    "parameters": 548,
+    "other": 0,
+    "bytes": 1165,
+    "sha256": "3bdd45e074d4e0fe94264413cbd6d0aef757e39c8eaae414182348cf70570f67",
+    "accuracy": 0.6888888888888889,
+    "ba": 0.6888888888888889,
+    "f1": 0.6885428253615128,
+    "auc": 0.7748148148148148,
+    "seconds": 0.002945499999441381
+  },
+  {
+    "id": 69,
+    "atoms": [
+      "a_phase",
+      "b_erd"
+    ],
+    "solver": "ridge",
+    "parents": [
+      13,
+      42
+    ],
+    "source": 701,
+    "parameters": 1412,
+    "other": 0,
+    "bytes": 2113,
+    "sha256": "106a8bb18d9d04cfb5d34ddea8a55c0ce8a5c795ae0ede1d81024617b44f03bb",
+    "accuracy": 0.6111111111111112,
+    "ba": 0.6111111111111112,
+    "f1": 0.609907120743034,
+    "auc": 0.6466666666666666,
+    "seconds": 0.010010999999394699
+  },
+  {
+    "id": 70,
+    "atoms": [
+      "g_level",
+      "g_slope"
+    ],
+    "solver": "diag",
+    "parents": [
+      18,
+      23
+    ],
+    "source": 468,
+    "parameters": 32,
+    "other": 0,
+    "bytes": 500,
+    "sha256": "f737e6dae1e47738fa0019b3a98489e0a2d6bdd225a0b06fbea36c0b533e6b7a",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555555,
+    "f1": 0.7014925373134329,
+    "auc": 0.7567901234567901,
+    "seconds": 0.00035799999932351056
+  },
+  {
+    "id": 71,
+    "atoms": [
+      "erp_pre",
+      "l_burst"
+    ],
+    "solver": "sparse",
+    "parents": [
+      8,
+      44
+    ],
+    "source": 673,
+    "parameters": 2436,
+    "other": 0,
+    "bytes": 3109,
+    "sha256": "3b0b10f8aaa7fefd0791f11ece8359cc756dc5770c966098cc790a34e5a19ef6",
+    "accuracy": 0.6944444444444444,
+    "ba": 0.6944444444444444,
+    "f1": 0.6944350134263404,
+    "auc": 0.7612345679012346,
+    "seconds": 0.009541999999783002
+  },
+  {
+    "id": 72,
+    "atoms": [
+      "g_dynamics",
+      "g_erd"
+    ],
+    "solver": "lda",
+    "parents": [
+      19,
+      21
+    ],
+    "source": 496,
+    "parameters": 100,
+    "other": 0,
+    "bytes": 596,
+    "sha256": "e162b1affc2785e2b619be8e7a8ca20a47713a29062a57835d092682d5a9b395",
+    "accuracy": 0.6666666666666666,
+    "ba": 0.6666666666666667,
+    "f1": 0.6571428571428571,
+    "auc": 0.7112345679012345,
+    "seconds": 0.0004674000001614331
+  },
+  {
+    "id": 73,
+    "atoms": [
+      "m_burst",
+      "r_slope"
+    ],
+    "solver": "robust",
+    "parents": [
+      2,
+      35
+    ],
+    "source": 799,
+    "parameters": 244,
+    "other": 0,
+    "bytes": 1043,
+    "sha256": "ff1026df9166a069448ac92ee0bbbd81fad5fd5337fd140111b9e0aa794a7db8",
+    "accuracy": 0.7333333333333333,
+    "ba": 0.7333333333333334,
+    "f1": 0.7330367074527253,
+    "auc": 0.825679012345679,
+    "seconds": 0.0015259000001606182
+  },
+  {
+    "id": 74,
+    "atoms": [
+      "b_rebound",
+      "erp_start"
+    ],
+    "solver": "group",
+    "parents": [
+      16,
+      45
+    ],
+    "source": 683,
+    "parameters": 2308,
+    "other": 0,
+    "bytes": 2991,
+    "sha256": "14bbd71c03e2b882ffcea38cbe493284a5963c4af81aff049a1887da25162e18",
+    "accuracy": 0.6444444444444445,
+    "ba": 0.6444444444444444,
+    "f1": 0.6444005432769477,
+    "auc": 0.6876543209876543,
+    "seconds": 0.024140299999999115
+  },
+  {
+    "id": 75,
+    "atoms": [
+      "a_level",
+      "erp_stop"
+    ],
+    "solver": "ridge",
+    "parents": [
+      24,
+      47
+    ],
+    "source": 582,
+    "parameters": 2468,
+    "other": 0,
+    "bytes": 3050,
+    "sha256": "6f59a885d311f76b99458955139e1a0f543394b007b09c1e95016e56a679448d",
+    "accuracy": 0.6722222222222223,
+    "ba": 0.6722222222222223,
+    "f1": 0.6692722120145744,
+    "auc": 0.7611111111111111,
+    "seconds": 0.0237741000000824
+  },
+  {
+    "id": 76,
+    "atoms": [
+      "b_erd",
+      "b_phase"
+    ],
+    "solver": "diag",
+    "parents": [
+      13,
+      40
+    ],
+    "source": 538,
+    "parameters": 452,
+    "other": 0,
+    "bytes": 990,
+    "sha256": "ae96905a2213b32c9486714b006ee6e1c29ea2da639d1b7ddc45fe317d639f87",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555555,
+    "f1": 0.7055464674835643,
+    "auc": 0.7244444444444444,
+    "seconds": 0.0022509000000354717
+  },
+  {
+    "id": 77,
+    "atoms": [
+      "l_burst",
+      "m_erd"
+    ],
+    "solver": "sparse",
+    "parents": [
+      1,
+      8
+    ],
+    "source": 686,
+    "parameters": 260,
+    "other": 0,
+    "bytes": 946,
+    "sha256": "02e06a9957a48227b8e3428b54a8e2960b74685622786f146c865c51d7ded9e5",
+    "accuracy": 0.6944444444444444,
+    "ba": 0.6944444444444444,
+    "f1": 0.6944350134263404,
+    "auc": 0.7571604938271604,
+    "seconds": 0.0007197999993877602
+  },
+  {
+    "id": 78,
+    "atoms": [
+      "b_burst",
+      "g_slope"
+    ],
+    "solver": "lda",
+    "parents": [
+      14,
+      23
+    ],
+    "source": 716,
+    "parameters": 208,
+    "other": 0,
+    "bytes": 924,
+    "sha256": "fc3a8b0117819a0dd4e02ba34526d9ea2c4ed3e2e05169b846fd04a1a051f578",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555555,
+    "f1": 0.7048175995544417,
+    "auc": 0.7982716049382717,
+    "seconds": 0.000692200000230514
+  },
+  {
+    "id": 79,
+    "atoms": [
+      "a_slope",
+      "l_dynamics"
+    ],
+    "solver": "robust",
+    "parents": [
+      9,
+      29
+    ],
+    "source": 789,
+    "parameters": 492,
+    "other": 0,
+    "bytes": 1281,
+    "sha256": "a460f1c2bbab41f2312b0d16f428186fa25c4e872dc5c08e2c2bd84c2d70188b",
+    "accuracy": 0.7611111111111111,
+    "ba": 0.7611111111111111,
+    "f1": 0.7605123920913395,
+    "auc": 0.8303703703703704,
+    "seconds": 0.004741100000501319
+  },
+  {
+    "id": 80,
+    "atoms": [
+      "l_slope",
+      "m_slope"
+    ],
+    "solver": "group",
+    "parents": [
+      5,
+      11
+    ],
+    "source": 679,
+    "parameters": 100,
+    "other": 0,
+    "bytes": 779,
+    "sha256": "e15499e4f06ca93a3605b93134722c86816228b861ed95de5a7126c692b536ca",
+    "accuracy": 0.7277777777777777,
+    "ba": 0.7277777777777779,
+    "f1": 0.724021402421853,
+    "auc": 0.8377777777777777,
+    "seconds": 0.0005267999995339778
+  },
+  {
+    "id": 81,
+    "atoms": [
+      "g_slope",
+      "r_level"
+    ],
+    "solver": "ridge",
+    "parents": [
+      23,
+      30
+    ],
+    "source": 804,
+    "parameters": 80,
+    "other": 0,
+    "bytes": 884,
+    "sha256": "80d0fac95121603c11d691fce5978c8ce66e3df29ff869b60d7f23353ec06f6f",
+    "accuracy": 0.75,
+    "ba": 0.75,
+    "f1": 0.7482517482517483,
+    "auc": 0.8109876543209876,
+    "seconds": 0.000379800000700925
+  },
+  {
+    "id": 82,
+    "atoms": [
+      "a_level",
+      "r_slope"
+    ],
+    "solver": "diag",
+    "parents": [
+      24,
+      35
+    ],
+    "source": 777,
+    "parameters": 276,
+    "other": 0,
+    "bytes": 1053,
+    "sha256": "41ecd2c715ba4848ed8262b43e77a38fb3fd2206f92c8693bdae515b476324e8",
+    "accuracy": 0.7444444444444445,
+    "ba": 0.7444444444444445,
+    "f1": 0.7381072874493927,
+    "auc": 0.8071604938271605,
+    "seconds": 0.0007341999998971005
+  },
+  {
+    "id": 83,
+    "atoms": [
+      "a_dynamics",
+      "a_spectrum"
+    ],
+    "solver": "sparse",
+    "parents": [
+      27,
+      43
+    ],
+    "source": 532,
+    "parameters": 2860,
+    "other": 0,
+    "bytes": 3392,
+    "sha256": "870837e2f308d1ae39071977468c7b74274e2f46cd32b950d4b085c73df1ede7",
+    "accuracy": 0.6722222222222223,
+    "ba": 0.6722222222222223,
+    "f1": 0.6459881996066535,
+    "auc": 0.7480246913580247,
+    "seconds": 0.0103664000007484
+  },
+  {
+    "id": 84,
+    "atoms": [
+      "a_level",
+      "b_spectrum"
+    ],
+    "solver": "lda",
+    "parents": [
+      24,
+      41
+    ],
+    "source": 671,
+    "parameters": 724,
+    "other": 0,
+    "bytes": 1395,
+    "sha256": "66f64974dca349cf6f6e84b2d9b199ccdfd32809588f405621cb35a774525690",
+    "accuracy": 0.7277777777777777,
+    "ba": 0.7277777777777779,
+    "f1": 0.7258741258741259,
+    "auc": 0.7446913580246913,
+    "seconds": 0.004246700000294368
+  },
+  {
+    "id": 85,
+    "atoms": [
+      "b_burst",
+      "b_dynamics"
+    ],
+    "solver": "robust",
+    "parents": [
+      14,
+      15
+    ],
+    "source": 507,
+    "parameters": 516,
+    "other": 0,
+    "bytes": 1023,
+    "sha256": "ed26e8c70efcddc77c159e97410cdc4c8ffa9ab305fc9b0e199c9b68a45ee236",
+    "accuracy": 0.6777777777777778,
+    "ba": 0.6777777777777778,
+    "f1": 0.6758166687368028,
+    "auc": 0.7096296296296296,
+    "seconds": 0.0045714999996562256
+  },
+  {
+    "id": 86,
+    "atoms": [
+      "b_slope",
+      "m_rebound"
+    ],
+    "solver": "group",
+    "parents": [
+      4,
+      17
+    ],
+    "source": 685,
+    "parameters": 116,
+    "other": 0,
+    "bytes": 801,
+    "sha256": "e34bb16ce305b5e039e5e104c95e2c968d3020b1755972b0d9a71ef2124139b9",
+    "accuracy": 0.6888888888888889,
+    "ba": 0.6888888888888889,
+    "f1": 0.6709753231492361,
+    "auc": 0.7345679012345679,
+    "seconds": 0.0005069999997431296
+  },
+  {
+    "id": 87,
+    "atoms": [
+      "b_phase",
+      "erp_pre"
+    ],
+    "solver": "ridge",
+    "parents": [
+      40,
+      44
+    ],
+    "source": 589,
+    "parameters": 2628,
+    "other": 0,
+    "bytes": 3217,
+    "sha256": "8943b6a10777558f0e62dcd61e93dff82167ce68e3a32f9ff5f221178086375c",
+    "accuracy": 0.6722222222222223,
+    "ba": 0.6722222222222223,
+    "f1": 0.671400724032303,
+    "auc": 0.7354320987654321,
+    "seconds": 0.02658439999959228
+  },
+  {
+    "id": 88,
+    "atoms": [
+      "b_level",
+      "b_spectrum",
+      "m_slope"
+    ],
+    "solver": "lda",
+    "parents": [
+      51,
+      41
+    ],
+    "source": 725,
+    "parameters": 612,
+    "other": 0,
+    "bytes": 1337,
+    "sha256": "88562c754d176217e858a56c566043ae80e92f3e741a99ce19cd2149fad4e3dc",
+    "accuracy": 0.7555555555555555,
+    "ba": 0.7555555555555555,
+    "f1": 0.7550717466600693,
+    "auc": 0.764320987654321,
+    "seconds": 0.0034821999997802777
+  },
+  {
+    "id": 89,
+    "atoms": [
+      "b_phase",
+      "erp_pre",
+      "m_level"
+    ],
+    "solver": "robust",
+    "parents": [
+      87,
+      0
+    ],
+    "source": 811,
+    "parameters": 2692,
+    "other": 0,
+    "bytes": 3503,
+    "sha256": "ca0de144b7f1fc4445382886bf28d26263ad3ea815fa10b5ecda289e6179b82b",
+    "accuracy": 0.7166666666666667,
+    "ba": 0.7166666666666667,
+    "f1": 0.7159565580618212,
+    "auc": 0.7890123456790124,
+    "seconds": 0.039765299999999115
+  },
+  {
+    "id": 90,
+    "atoms": [
+      "b_erd",
+      "r_burst",
+      "r_level"
+    ],
+    "solver": "group",
+    "parents": [
+      60,
+      32
+    ],
+    "source": 862,
+    "parameters": 324,
+    "other": 0,
+    "bytes": 1186,
+    "sha256": "7932cbaedc96379ef2bf08bae70dfbbb6218a224c192f87e375acb766c1211d1",
+    "accuracy": 0.7555555555555555,
+    "ba": 0.7555555555555555,
+    "f1": 0.7550717466600693,
+    "auc": 0.8145679012345679,
+    "seconds": 0.0016526999997950043
+  },
+  {
+    "id": 91,
+    "atoms": [
+      "a_phase",
+      "b_phase",
+      "l_dynamics"
+    ],
+    "solver": "ridge",
+    "parents": [
+      59,
+      40
+    ],
+    "source": 896,
+    "parameters": 2052,
+    "other": 0,
+    "bytes": 2948,
+    "sha256": "5364a67986b405723fc3b70e25a3441a47c502fb6b3cdff3a773d7af294d5626",
+    "accuracy": 0.6944444444444444,
+    "ba": 0.6944444444444444,
+    "f1": 0.6936786410470621,
+    "auc": 0.7760493827160494,
+    "seconds": 0.01824789999955101
+  },
+  {
+    "id": 92,
+    "atoms": [
+      "b_burst",
+      "g_burst",
+      "l_spectrum"
+    ],
+    "solver": "diag",
+    "parents": [
+      68,
+      14
+    ],
+    "source": 894,
+    "parameters": 740,
+    "other": 0,
+    "bytes": 1634,
+    "sha256": "3248014dbdd69482f9e93afe7af5f3fe568e3b0c7c772e3e8a2d3aabab337de3",
+    "accuracy": 0.6555555555555556,
+    "ba": 0.6555555555555556,
+    "f1": 0.6428114197926001,
+    "auc": 0.7579012345679013,
+    "seconds": 0.003806599999734317
+  },
+  {
+    "id": 93,
+    "atoms": [
+      "g_burst",
+      "g_level",
+      "l_spectrum"
+    ],
+    "solver": "sparse",
+    "parents": [
+      68,
+      18
+    ],
+    "source": 646,
+    "parameters": 564,
+    "other": 0,
+    "bytes": 1210,
+    "sha256": "d22e1168fc54c89ebaa0554f25534cb5251f77f90164a6c44fbacc7ebcad8f41",
+    "accuracy": 0.7222222222222222,
+    "ba": 0.7222222222222222,
+    "f1": 0.7194163860830527,
+    "auc": 0.7930864197530865,
+    "seconds": 0.002157699999770557
+  },
+  {
+    "id": 94,
+    "atoms": [
+      "a_level",
+      "b_level",
+      "erp_stop"
+    ],
+    "solver": "lda",
+    "parents": [
+      75,
+      12
+    ],
+    "source": 885,
+    "parameters": 2532,
+    "other": 0,
+    "bytes": 3417,
+    "sha256": "2e8f9511d6a37b319b97a7f90c9bf53b9ceaf8e1eae2bbd8671222e8d732f6af",
+    "accuracy": 0.7166666666666667,
+    "ba": 0.7166666666666667,
+    "f1": 0.7141166578431067,
+    "auc": 0.7880246913580247,
+    "seconds": 0.025607100000343053
+  },
+  {
+    "id": 95,
+    "atoms": [
+      "g_dynamics",
+      "g_erd",
+      "m_level"
+    ],
+    "solver": "robust",
+    "parents": [
+      72,
+      0
+    ],
+    "source": 718,
+    "parameters": 164,
+    "other": 0,
+    "bytes": 882,
+    "sha256": "c9bf9165879a7d4a52f18ca702d852f76891b1d57f0b300a57b673290d201cdd",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555555,
+    "f1": 0.6965552339451,
+    "auc": 0.7532098765432099,
+    "seconds": 0.001110500000322645
+  },
+  {
+    "id": 96,
+    "atoms": [
+      "erp_stop",
+      "g_erd",
+      "l_spectrum"
+    ],
+    "solver": "group",
+    "parents": [
+      54,
+      19
+    ],
+    "source": 846,
+    "parameters": 2756,
+    "other": 0,
+    "bytes": 3602,
+    "sha256": "bfe270c2853424acfca1013963fcf0c07c5b145d39f175dd9a830c7cca372347",
+    "accuracy": 0.6888888888888889,
+    "ba": 0.6888888888888889,
+    "f1": 0.6879256965944271,
+    "auc": 0.7203703703703703,
+    "seconds": 0.029995599999892875
+  },
+  {
+    "id": 97,
+    "atoms": [
+      "b_burst",
+      "g_slope",
+      "m_dynamics"
+    ],
+    "solver": "ridge",
+    "parents": [
+      78,
+      3
+    ],
+    "source": 965,
+    "parameters": 528,
+    "other": 0,
+    "bytes": 1493,
+    "sha256": "6c48a12850052f395ee905742a9dc66a1022d16bec21c0c93694303c1fe3a881",
+    "accuracy": 0.7722222222222223,
+    "ba": 0.7722222222222221,
+    "f1": 0.7696557320765317,
+    "auc": 0.8471604938271605,
+    "seconds": 0.002666700000190758
+  },
+  {
+    "id": 98,
+    "atoms": [
+      "l_burst",
+      "l_slope",
+      "m_dynamics"
+    ],
+    "solver": "diag",
+    "parents": [
+      50,
+      3
+    ],
+    "source": 741,
+    "parameters": 564,
+    "other": 0,
+    "bytes": 1305,
+    "sha256": "2f86b82f1d61ca4212f1f967889b97640dc4dcdf458b144433f12c7b51bb0e28",
+    "accuracy": 0.7666666666666667,
+    "ba": 0.7666666666666666,
+    "f1": 0.7659442724458204,
+    "auc": 0.835925925925926,
+    "seconds": 0.0025884000006044516
+  },
+  {
+    "id": 99,
+    "atoms": [
+      "b_phase",
+      "b_slope",
+      "m_rebound"
+    ],
+    "solver": "sparse",
+    "parents": [
+      86,
+      40
+    ],
+    "source": 777,
+    "parameters": 500,
+    "other": 0,
+    "bytes": 1277,
+    "sha256": "ef440e84fbf37be90df76d74cf3c02712e81694459397580c38a632b51cca9a2",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555555,
+    "f1": 0.6965552339451,
+    "auc": 0.7956790123456791,
+    "seconds": 0.0020228000003044144
+  },
+  {
+    "id": 100,
+    "atoms": [
+      "a_phase",
+      "b_burst",
+      "l_dynamics"
+    ],
+    "solver": "lda",
+    "parents": [
+      59,
+      14
+    ],
+    "source": 984,
+    "parameters": 1860,
+    "other": 0,
+    "bytes": 2844,
+    "sha256": "b5b4111e4bf320e557fecb6971f9ed60139d96f97d7bb91d2554c23a2a28fc3c",
+    "accuracy": 0.6388888888888888,
+    "ba": 0.6388888888888888,
+    "f1": 0.6386100386100386,
+    "auc": 0.725679012345679,
+    "seconds": 0.014563499999894702
+  },
+  {
+    "id": 101,
+    "atoms": [
+      "erp_pre",
+      "l_burst",
+      "m_level"
+    ],
+    "solver": "robust",
+    "parents": [
+      71,
+      0
+    ],
+    "source": 895,
+    "parameters": 2500,
+    "other": 0,
+    "bytes": 3395,
+    "sha256": "40397e187540344cd6360728779604a86818bd13ac32e970eaa510262280fdcc",
+    "accuracy": 0.7333333333333333,
+    "ba": 0.7333333333333334,
+    "f1": 0.7321428571428572,
+    "auc": 0.8102469135802469,
+    "seconds": 0.03368219999993016
+  },
+  {
+    "id": 102,
+    "atoms": [
+      "a_slope",
+      "b_erd",
+      "l_erd"
+    ],
+    "solver": "group",
+    "parents": [
+      55,
+      29
+    ],
+    "source": 1051,
+    "parameters": 300,
+    "other": 0,
+    "bytes": 1351,
+    "sha256": "41b8a217bde5b27390d276ac8fd1f7f4ff3efe90bac3b83a4b4cd89c6f31b9c7",
+    "accuracy": 0.6944444444444444,
+    "ba": 0.6944444444444444,
+    "f1": 0.6944350134263404,
+    "auc": 0.7297530864197531,
+    "seconds": 0.0011699000006046845
+  },
+  {
+    "id": 103,
+    "atoms": [
+      "g_burst",
+      "l_burst",
+      "l_slope"
+    ],
+    "solver": "ridge",
+    "parents": [
+      50,
+      20
+    ],
+    "source": 763,
+    "parameters": 292,
+    "other": 0,
+    "bytes": 1055,
+    "sha256": "291fdcedd254b8beb31cec1d990f8d7a4148b5febbefa572d0fc0afd47693f60",
+    "accuracy": 0.7666666666666667,
+    "ba": 0.7666666666666666,
+    "f1": 0.765625,
+    "auc": 0.8293827160493827,
+    "seconds": 0.0007849000003261608
+  },
+  {
+    "id": 104,
+    "atoms": [
+      "a_dynamics",
+      "a_spectrum",
+      "r_rebound"
+    ],
+    "solver": "diag",
+    "parents": [
+      83,
+      34
+    ],
+    "source": 864,
+    "parameters": 2924,
+    "other": 0,
+    "bytes": 3788,
+    "sha256": "d780bd513f83ebfc6e69a1621bbd20862dd7b4c146e9212519f7974f1c3474ff",
+    "accuracy": 0.6555555555555556,
+    "ba": 0.6555555555555556,
+    "f1": 0.6214896214896215,
+    "auc": 0.7390123456790123,
+    "seconds": 0.0136529999999766
+  },
+  {
+    "id": 105,
+    "atoms": [
+      "b_rebound",
+      "erp_late",
+      "erp_start"
+    ],
+    "solver": "sparse",
+    "parents": [
+      74,
+      46
+    ],
+    "source": 817,
+    "parameters": 11268,
+    "other": 0,
+    "bytes": 12085,
+    "sha256": "1ecc2959ec86bcf07d83f25a98b75e06216b1a950fb59ef1e8a581b0517e655c",
+    "accuracy": 0.6277777777777778,
+    "ba": 0.6277777777777778,
+    "f1": 0.626382477771926,
+    "auc": 0.7133333333333334,
+    "seconds": 0.05293729999993957
+  },
+  {
+    "id": 106,
+    "atoms": [
+      "a_phase",
+      "erp_late",
+      "l_dynamics"
+    ],
+    "solver": "lda",
+    "parents": [
+      59,
+      46
+    ],
+    "source": 841,
+    "parameters": 10628,
+    "other": 0,
+    "bytes": 11469,
+    "sha256": "790fe24530f1efd675ee98ae32cdf20c4c24369f77a709d5cf9d3d7770b3ecde",
+    "accuracy": 0.5833333333333334,
+    "ba": 0.5833333333333334,
+    "f1": 0.5817714303417082,
+    "auc": 0.6781481481481482,
+    "seconds": 0.14263729999947827
+  },
+  {
+    "id": 107,
+    "atoms": [
+      "a_spectrum",
+      "g_dynamics",
+      "g_erd"
+    ],
+    "solver": "robust",
+    "parents": [
+      72,
+      43
+    ],
+    "source": 738,
+    "parameters": 1836,
+    "other": 0,
+    "bytes": 2574,
+    "sha256": "d36f5268df9ecdd4f2cae939310210b3fa5ddf9b7f0c543321c0dd01a5c9d6b0",
+    "accuracy": 0.6333333333333333,
+    "ba": 0.6333333333333333,
+    "f1": 0.6296296296296295,
+    "auc": 0.6549382716049382,
+    "seconds": 0.020531099999971048
+  },
+  {
+    "id": 108,
+    "atoms": [
+      "b_erd",
+      "m_rebound",
+      "r_slope"
+    ],
+    "solver": "group",
+    "parents": [
+      61,
+      13
+    ],
+    "source": 1067,
+    "parameters": 180,
+    "other": 0,
+    "bytes": 1247,
+    "sha256": "186acb69dc14149018b60826fa1fa07c53ca4b9a4ad6ffde1f38f2703ec7fe28",
+    "accuracy": 0.7111111111111111,
+    "ba": 0.711111111111111,
+    "f1": 0.7105393369619001,
+    "auc": 0.7977777777777778,
+    "seconds": 0.0006983000002946937
+  },
+  {
+    "id": 109,
+    "atoms": [
+      "g_dynamics",
+      "g_erd",
+      "m_phase"
+    ],
+    "solver": "ridge",
+    "parents": [
+      72,
+      36
+    ],
+    "source": 652,
+    "parameters": 484,
+    "other": 0,
+    "bytes": 1136,
+    "sha256": "5e0e926fb652feec004b35da3787eff11e557901c3a12a5512a4942c74889cb1",
+    "accuracy": 0.6666666666666666,
+    "ba": 0.6666666666666667,
+    "f1": 0.664637933176003,
+    "auc": 0.7220987654320987,
+    "seconds": 0.002650800000083109
+  },
+  {
+    "id": 110,
+    "atoms": [
+      "a_burst",
+      "b_rebound",
+      "erp_start"
+    ],
+    "solver": "diag",
+    "parents": [
+      74,
+      26
+    ],
+    "source": 927,
+    "parameters": 2980,
+    "other": 0,
+    "bytes": 3907,
+    "sha256": "ee697ed86ce2f471ecb1143f053f83eaf7849d9039de9d38bf7b66f69ce80ac5",
+    "accuracy": 0.7444444444444445,
+    "ba": 0.7444444444444445,
+    "f1": 0.7424091587854653,
+    "auc": 0.8028395061728395,
+    "seconds": 0.014200600000549457
+  },
+  {
+    "id": 111,
+    "atoms": [
+      "a_level",
+      "erp_stop",
+      "r_erd"
+    ],
+    "solver": "sparse",
+    "parents": [
+      75,
+      31
+    ],
+    "source": 913,
+    "parameters": 2532,
+    "other": 0,
+    "bytes": 3445,
+    "sha256": "fbb6c6ab93f75369d5e7f59ce252266119092614c1e4ba319f7206d9c1eeb38a",
+    "accuracy": 0.6611111111111111,
+    "ba": 0.6611111111111111,
+    "f1": 0.6580611005574414,
+    "auc": 0.7060493827160493,
+    "seconds": 0.010886699999900884
+  },
+  {
+    "id": 112,
+    "atoms": [
+      "b_burst",
+      "b_slope",
+      "g_slope"
+    ],
+    "solver": "lda",
+    "parents": [
+      78,
+      17
+    ],
+    "source": 761,
+    "parameters": 256,
+    "other": 0,
+    "bytes": 1017,
+    "sha256": "7880eff187138f69808bf9f143b09f05cb719d5bc5e054b23e0174ddccbf29eb",
+    "accuracy": 0.7055555555555556,
+    "ba": 0.7055555555555555,
+    "f1": 0.7022378975623459,
+    "auc": 0.7971604938271605,
+    "seconds": 0.0007917000002635177
+  },
+  {
+    "id": 113,
+    "atoms": [
+      "a_level",
+      "erp_stop",
+      "r_dynamics"
+    ],
+    "solver": "robust",
+    "parents": [
+      75,
+      33
+    ],
+    "source": 923,
+    "parameters": 2788,
+    "other": 0,
+    "bytes": 3711,
+    "sha256": "ae11f3e9cd998cbfc41c97bc8632adb4c0d9917cdca260c08fbf20cc36f7bf22",
+    "accuracy": 0.7388888888888889,
+    "ba": 0.7388888888888889,
+    "f1": 0.7359468148194388,
+    "auc": 0.8076543209876543,
+    "seconds": 0.040819400000145833
+  },
+  {
+    "id": 114,
+    "atoms": [
+      "a_burst",
+      "a_level",
+      "m_burst"
+    ],
+    "solver": "group",
+    "parents": [
+      52,
+      2
+    ],
+    "source": 790,
+    "parameters": 1092,
+    "other": 0,
+    "bytes": 1882,
+    "sha256": "56b4ff44579ad665f9e091041347c03eec0eedd2068ddebe9c6461cb26086a2d",
+    "accuracy": 0.6888888888888889,
+    "ba": 0.6888888888888889,
+    "f1": 0.6787353391126976,
+    "auc": 0.7558024691358025,
+    "seconds": 0.007266000000527129
+  },
+  {
+    "id": 115,
+    "atoms": [
+      "a_burst",
+      "a_dynamics",
+      "a_spectrum"
+    ],
+    "solver": "ridge",
+    "parents": [
+      83,
+      26
+    ],
+    "source": 583,
+    "parameters": 3532,
+    "other": 0,
+    "bytes": 4115,
+    "sha256": "eb1cf63eb4960ecb37454aa8e175c3f66c5d0ddbb5a1955122e87db0443ad7d1",
+    "accuracy": 0.7333333333333333,
+    "ba": 0.7333333333333334,
+    "f1": 0.7276509897869121,
+    "auc": 0.7469135802469136,
+    "seconds": 0.046013700000003155
+  },
+  {
+    "id": 116,
+    "atoms": [
+      "a_dynamics",
+      "b_rebound",
+      "g_erd"
+    ],
+    "solver": "diag",
+    "parents": [
+      65,
+      19
+    ],
+    "source": 1061,
+    "parameters": 1204,
+    "other": 0,
+    "bytes": 2265,
+    "sha256": "e7a993db3e5a694123cc3430f19cf65990d0c34854b1d38a535c5b7f069a9546",
+    "accuracy": 0.6833333333333333,
+    "ba": 0.6833333333333333,
+    "f1": 0.6601636249213342,
+    "auc": 0.7825925925925926,
+    "seconds": 0.005473399999573303
+  },
+  {
+    "id": 117,
+    "atoms": [
+      "a_dynamics",
+      "a_spectrum",
+      "erp_pre"
+    ],
+    "solver": "sparse",
+    "parents": [
+      83,
+      44
+    ],
+    "source": 659,
+    "parameters": 5100,
+    "other": 0,
+    "bytes": 5759,
+    "sha256": "e6d0f24646f1eb28e1c97a75b29479b679b227586290e737a03742f50c9a7cc2",
+    "accuracy": 0.7222222222222222,
+    "ba": 0.7222222222222222,
+    "f1": 0.7131565527791943,
+    "auc": 0.774320987654321,
+    "seconds": 0.021784600000501086
+  },
+  {
+    "id": 118,
+    "atoms": [
+      "b_phase",
+      "erp_pre",
+      "m_erd"
+    ],
+    "solver": "lda",
+    "parents": [
+      87,
+      1
+    ],
+    "source": 828,
+    "parameters": 2692,
+    "other": 0,
+    "bytes": 3520,
+    "sha256": "7b4f8a1f0e8e8fda28d4ea6da5fc7b5d8c262409b6eddd3a15c865ee42ad4392",
+    "accuracy": 0.6833333333333333,
+    "ba": 0.6833333333333333,
+    "f1": 0.6804833234717076,
+    "auc": 0.7311111111111112,
+    "seconds": 0.02829669999937323
+  },
+  {
+    "id": 119,
+    "atoms": [
+      "a_phase",
+      "g_erd",
+      "l_dynamics"
+    ],
+    "solver": "robust",
+    "parents": [
+      59,
+      19
+    ],
+    "source": 973,
+    "parameters": 1684,
+    "other": 0,
+    "bytes": 2657,
+    "sha256": "7709d5022689d11f2607d5fb4f7045542aad2340a5eabff4a2f62e61af673da0",
+    "accuracy": 0.6388888888888888,
+    "ba": 0.6388888888888888,
+    "f1": 0.6383419368798492,
+    "auc": 0.7375308641975309,
+    "seconds": 0.01854159999948024
+  },
+  {
+    "id": 120,
+    "atoms": [
+      "a_erd",
+      "g_erd",
+      "l_spectrum"
+    ],
+    "solver": "group",
+    "parents": [
+      66,
+      25
+    ],
+    "source": 950,
+    "parameters": 740,
+    "other": 0,
+    "bytes": 1690,
+    "sha256": "1a104111be66e9f483e4554cc26bbbf6a50d4b5d7d31f1bc25a1fbb31303d171",
+    "accuracy": 0.6166666666666667,
+    "ba": 0.6166666666666667,
+    "f1": 0.6113770768797522,
+    "auc": 0.6459259259259259,
+    "seconds": 0.004122000000279513
+  },
+  {
+    "id": 121,
+    "atoms": [
+      "a_rebound",
+      "b_level",
+      "m_slope"
+    ],
+    "solver": "ridge",
+    "parents": [
+      51,
+      28
+    ],
+    "source": 1006,
+    "parameters": 340,
+    "other": 0,
+    "bytes": 1346,
+    "sha256": "4b514b0a79c1fae6986ae21be2efbb16dfe3d5265dd9c96fdf2b0de069d47265",
+    "accuracy": 0.75,
+    "ba": 0.75,
+    "f1": 0.7499305362600722,
+    "auc": 0.7896296296296297,
+    "seconds": 0.0012059000000590459
+  },
+  {
+    "id": 122,
+    "atoms": [
+      "erp_pre",
+      "r_dynamics",
+      "r_level"
+    ],
+    "solver": "diag",
+    "parents": [
+      58,
+      30
+    ],
+    "source": 722,
+    "parameters": 2628,
+    "other": 0,
+    "bytes": 3350,
+    "sha256": "c505d5db4ed75e7b3e396ad30204547dda3ac6bfdaaea3ca9d990e37757d3552",
+    "accuracy": 0.7277777777777777,
+    "ba": 0.7277777777777779,
+    "f1": 0.7247105090670745,
+    "auc": 0.7919753086419753,
+    "seconds": 0.012148499999966589
+  },
+  {
+    "id": 123,
+    "atoms": [
+      "erp_late",
+      "m_rebound",
+      "r_slope"
+    ],
+    "solver": "sparse",
+    "parents": [
+      61,
+      46
+    ],
+    "source": 929,
+    "parameters": 9076,
+    "other": 0,
+    "bytes": 10005,
+    "sha256": "48f12564970a2e6e98f7527a98ad063af8ceb26532ba885bdbebec1d0f3d79ec",
+    "accuracy": 0.6222222222222222,
+    "ba": 0.6222222222222222,
+    "f1": 0.6192135390741662,
+    "auc": 0.7046913580246914,
+    "seconds": 0.03837370000019291
+  },
+  {
+    "id": 124,
+    "atoms": [
+      "l_slope",
+      "m_slope",
+      "r_erd"
+    ],
+    "solver": "lda",
+    "parents": [
+      80,
+      31
+    ],
+    "source": 1061,
+    "parameters": 164,
+    "other": 0,
+    "bytes": 1225,
+    "sha256": "eca8a9d67521e604ebdd91ed6e23ca9cdc556e079e70c007474622bc0ca19da2",
+    "accuracy": 0.7166666666666667,
+    "ba": 0.7166666666666667,
+    "f1": 0.7134742033147101,
+    "auc": 0.7919753086419753,
+    "seconds": 0.000607799999670533
+  },
+  {
+    "id": 125,
+    "atoms": [
+      "l_phase",
+      "m_level",
+      "r_dynamics"
+    ],
+    "solver": "robust",
+    "parents": [
+      57,
+      33
+    ],
+    "source": 973,
+    "parameters": 772,
+    "other": 0,
+    "bytes": 1745,
+    "sha256": "697d4d56811f8df08a40de89dcf1f8da7f2d48413823a1162eae0e824abdb61b",
+    "accuracy": 0.75,
+    "ba": 0.75,
+    "f1": 0.7477499922145059,
+    "auc": 0.8193827160493827,
+    "seconds": 0.0064601000003676745
+  },
+  {
+    "id": 126,
+    "atoms": [
+      "b_dynamics",
+      "erp_pre",
+      "l_burst"
+    ],
+    "solver": "group",
+    "parents": [
+      63,
+      44
+    ],
+    "source": 955,
+    "parameters": 2756,
+    "other": 0,
+    "bytes": 3711,
+    "sha256": "86364a1e6027ea7ea6d9824fd0cc50acdf1edaf112c4a87b918f395c360263a9",
+    "accuracy": 0.7277777777777777,
+    "ba": 0.7277777777777777,
+    "f1": 0.7267573344899161,
+    "auc": 0.758641975308642,
+    "seconds": 0.029658200000085344
+  },
+  {
+    "id": 127,
+    "atoms": [
+      "a_rebound",
+      "b_burst",
+      "g_slope"
+    ],
+    "solver": "ridge",
+    "parents": [
+      78,
+      28
+    ],
+    "source": 1055,
+    "parameters": 432,
+    "other": 0,
+    "bytes": 1487,
+    "sha256": "7dfe3d3022469dc7b619266ae8226ea7d576b60d3ad95e966c66232ab575317f",
+    "accuracy": 0.75,
+    "ba": 0.75,
+    "f1": 0.7499922837124602,
+    "auc": 0.8019753086419753,
+    "seconds": 0.001974099999642931
+  }
+]

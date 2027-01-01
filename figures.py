@@ -102,6 +102,11 @@ def save(fig, name):
         )
         fig.savefig(D / f"{name}.{fmt}", dpi=300, metadata=meta)
     fig.savefig(Path(".local") / f"{name}.png", dpi=145)
+    svg = D / f"{name}.svg"
+    clean = "\n".join(
+        line.rstrip() for line in svg.read_text(encoding="utf8").splitlines()
+    )
+    svg.write_bytes((clean + "\n").encode())
     plt.close(fig)
 
 
@@ -374,8 +379,99 @@ def generalization():
     save(fig, "generalization")
 
 
+def diagnostics():
+    fig = canvas(125)
+    gs = fig.add_gridspec(
+        2, 2, left=0.102, right=0.952, top=0.905, bottom=0.112, hspace=0.67, wspace=0.34
+    )
+    a, b, c, d = [fig.add_subplot(gs[i, j]) for i in range(2) for j in range(2)]
+    title(a, "a", "Motor asymmetry in training data", -0.18)
+    title(b, "b", "Fold 0 validation frontier", -0.18)
+    title(c, "c", "Fold 0 feedback and transfer to test", -0.18)
+    title(d, "d", "Zero-shot transfer to EEGMMIDB", -0.18)
+    raw = pd.read_csv(R / "development_effect.csv")
+    X = raw.iloc[:20][[f"hz{i}" for i in range(1, 41)]].to_numpy()
+    hz = np.arange(1, 41)
+    boot = np.random.default_rng(923).choice(20, (5000, 20))
+    lo, hi = np.quantile(X[boot].mean(1), [0.025, 0.975], axis=0)
+    a.fill_between(hz, lo, hi, fc="#D4E8E7", lw=0)
+    a.axhline(0, lw=0.6, color=SLATE, ls="--")
+    a.plot(hz, X.mean(0), lw=1.25, color=TEAL)
+    a.set(xlim=(1, 40), xlabel="Frequency (Hz)", ylabel="Signed log-power ratio")
+    for t in [12, 23]:
+        a.annotate(
+            str(t) + " Hz",
+            (t, X.mean(0)[t - 1]),
+            xytext=(3, -9),
+            textcoords="offset points",
+            fontsize=6,
+            color=TEAL,
+        )
+    p = pd.read_csv(R / "fold0/profile.csv").query("arm=='evolution'")
+    b.scatter(p.bytes / 1000, 100 * p.ba, color="#C2CED7", s=8, edgecolor="none")
+    q = p[p.pareto]
+    b.scatter(
+        q.bytes / 1000,
+        q.ba * 100,
+        s=13,
+        c=TEAL,
+        edgecolor="white",
+        lw=0.35,
+        label="Non-dominated",
+    )
+    b.set_xscale("log")
+    b.set_xticks([0.5, 1, 2, 5, 10], ["0.5", "1", "2", "5", "10"])
+    b.set(xlabel="Program size (KB, log scale)", ylabel="Validation accuracy (%)")
+    b.legend(loc="lower right", fontsize=6.5)
+    for test, label, col, symbol in [
+        (False, "Validation, 3 people", AMBER, "o"),
+        (True, "Test, 6 people", TEAL, "s"),
+    ]:
+        names = ["HL", "R1", "Manual"]
+        v = [
+            summary.loc["supplement", m].accuracy
+            if test
+            else deploy.query("fold==0 and method==@m").validation_ba.iloc[0]
+            for m in names
+        ]
+        c.plot(
+            [0, 1, 2],
+            np.array(v) * 100,
+            marker=symbol,
+            label=label,
+            color=col,
+            lw=1,
+            ms=4,
+        )
+    c.set(
+        xticks=[0, 1, 2],
+        xticklabels=["Automatic", "Curvature", "+ Recovery"],
+        ylim=(65, 90),
+        xlim=(-0.23, 2.2),
+        ylabel="Accuracy (%)",
+    )
+    c.legend(loc="center", ncols=2, fontsize=6, handlelength=1.2, columnspacing=1.2)
+    data = 100 * subjects.query("protocol=='external'").accuracy
+    d.hist(data, bins=np.arange(20, 106, 5), color="#ADC7D3", ec="white", lw=0.6)
+    d.axvline(50, color=SLATE, lw=0.8, ls="--")
+    d.axvline(data.mean(), color=TEAL, lw=1.3)
+    d.text(
+        0.98,
+        0.91,
+        f"n = {len(data)}\nMean {data.mean():.2f}%",
+        ha="right",
+        va="top",
+        transform=d.transAxes,
+        color=TEAL,
+    )
+    d.set(xlabel="Individual accuracy (%)", ylabel="Participants", xlim=(20, 101))
+    save(fig, "diagnostics")
+
+
 if __name__ == "__main__":
     Path(".local").mkdir(exist_ok=True)
     compare()
     search()
     generalization()
+
+    diagnostics()

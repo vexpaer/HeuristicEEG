@@ -1,0 +1,28 @@
+{
+  "winner": "integrated_24_contrast",
+  "validation": {
+    "name": "integrated_24_contrast",
+    "views": 38,
+    "balanced_accuracy": 0.5709273986351882
+  },
+  "candidates": 33,
+  "sha256": {
+    "physionet_mi/preprocess.py": "156890d297bacc5b8914d9de29ff3714718711badd59976e74ee06a2931e26a9",
+    "physionet_mi/signals.py": "44155d1effbff60f28e304cec46b4114d9d7478098cd52215c4eae39cbb88358",
+    "physionet_mi/evidence.py": "4da5bf6e1f0a1b2f99fbdb7cb311bfee8d8d3d90141323ab59f2e1913c1fd745",
+    "physionet_mi/revision.py": "d18bb189dd4bc586ec5527f61d4ab1af7aec283412e2e48ec18ce8fc1abcb56d",
+    "physionet_mi/rhythm.py": "e1b86765e579ac84117ada7ec9afff0f706c863ec89a40e7f918503e662c3fee",
+    "physionet_mi/compose.py": "863301fe08538eb5b835ca3d49c455700bf637704db908d3d2c9af46e665f50e",
+    "physionet_mi/experiment.py": "a4ee5a1b0434208fc54f636b587126c92df7ea67e1c13c1dc6ce758b6dd58982",
+    "physionet_mi/download.py": "5e602338506a9f41dfaeb1bae23423ae8b7ad65e98a60420ffa2992c83b0c4e9",
+    "physionet_mi/protocol.md": "4892bb08e183fb60ca5c52c6c610f121ae578d748abf43268bf8d2d1d94ad41b",
+    "physionet_mi/requirements.txt": "bcd9ae4b130b2dd7754bcc228c1b8414737c1c1b9602d5860230e20ca32a9bf4",
+    "requirements.txt": "d75e212f7095b8411b1407622491d7801e5e450bcc06f3dceac6c76c4c5428ec",
+    "physionet_mi/results/menu.json": "8abcc040dfb2142a2f4ac231dbd50456eab6d681eeedaa033cc29b70b86cb5c9",
+    "physionet_mi/results/train_audit.json": "72617edbd7b6866d65c54d7068d405a6f7195695234ba7c85c4cc55758906259",
+    "physionet_mi/results/validation_audit.json": "d1350f31d5902ce32b6f2663b8c0b74994ea42d040f9d685f05c9a76bebc27f9",
+    "physionet_mi/results/validation.csv": "32a448f054ae536de1e3692a9ab875a20e13b6068fd3c27f2ab919a12436b939",
+    "physionet_mi/results/program.json": "4396c5b39c276a32a6692f84933a7fd46ca6ff78b8a26c67de7fa45044b1c277",
+    "physionet_mi/results/weights.bin": "4ec082bb224a14e50a1eb057ec239f47fed96b196f46c7d19cdaf3a4070a5031"
+  }
+}

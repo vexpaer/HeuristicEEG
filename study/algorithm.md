@@ -1,0 +1,6 @@
+## Frozen implementation
+
+The code in grammar.py, search.py and classics.py at the pre-development commit is authoritative. Compile programs by dependency tracing, fit each only on train, mate them via error intersection on validation. Both arms start with the same 48 operations, then evaluate 40 distinct two-operation and 40 distinct three-operation programs with a matched solver schedule. No reuse of validation trials in fitting. Arm budget covers actual evaluated candidates, with screening by already stored errors in the adaptive arm. Cross-subject selection uses fold validation BA. For the secondary within-person probes, freeze the selected solver and operations and the selected classical hyperparameters from the other subjects. No personal candidate selection. Group centering on a single subject reduces to pooled residual centering.
+
+Prespecified ablations of the unrestricted winner include dropping each constituent and retraining (when more than one), replacing its solver by pooled LDA, and evaluating its first constituent alone. Time masking probes zero out all but [0,10), [2,10), or [-2,0) in both training and evaluation, refitting the same program. Interpret zero padding cautiously in log-power models. Report any constant designs as chance at the tie rule. Confirmed test scores are never inputs to search.
+
